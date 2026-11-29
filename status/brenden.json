@@ -1,17 +1,38 @@
 {
   "agent": "brenden",
-  "state": "done",
-  "updated": "2026-11-22T12:04:03Z",
+  "state": "working",
+  "updated": "2026-11-29T12:03:48Z",
   "lastRun": "2026-11-22T12:04:03Z",
-  "summary": "Content desk done: 6 posts and a newsletter draft ready.",
+  "summary": "Brenden is working on this week's content desk.",
   "report": null,
   "items": [
-    { "title": "Post draft", "category": "post" },
-    { "title": "Post draft", "category": "post" },
-    { "title": "Post draft", "category": "post" },
-    { "title": "Poll draft", "category": "post" },
-    { "title": "Post draft", "category": "post" },
-    { "title": "Post draft", "category": "post" },
-    { "title": "Newsletter draft", "category": "newsletter" }
+    {
+      "title": "Post draft",
+      "category": "post"
+    },
+    {
+      "title": "Post draft",
+      "category": "post"
+    },
+    {
+      "title": "Post draft",
+      "category": "post"
+    },
+    {
+      "title": "Poll draft",
+      "category": "post"
+    },
+    {
+      "title": "Post draft",
+      "category": "post"
+    },
+    {
+      "title": "Post draft",
+      "category": "post"
+    },
+    {
+      "title": "Newsletter draft",
+      "category": "newsletter"
+    }
   ]
 }
