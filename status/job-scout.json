@@ -1,73 +1,100 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-11-30T12:45:43Z",
-  "lastRun": "2026-11-27T12:50:17Z",
-  "summary": "Found 7 new roles: 3 art, 4 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-11-27.md",
+  "state": "done",
+  "updated": "2026-11-30T12:48:53Z",
+  "lastRun": "2026-11-30T12:48:53Z",
+  "summary": "Found 10 new roles: 7 art, 3 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-11-30.md",
   "items": [
     {
-      "title": "IT Support Technician (Logistics)",
-      "company": "SpaceX",
+      "title": "Office & Operations Coordinator",
+      "company": "Shark Byte Systems",
       "location": "New York, NY",
-      "url": "https://to.indeed.com/aalwgfl2ddkd",
+      "url": "https://to.indeed.com/aaxsjzy4fxzz",
       "source": "Indeed",
       "category": "art",
-      "note": "Hands-on IT support with hardware deployment, tiered tickets and IT asset inventory. HS diploma plus 1+ year IT support, $39-55/hr. Confirm the NYC site."
+      "note": "Tech-company ops role: Jira ticket triage, hardware purchasing, office vendors. $70-90K, no degree listed, short train commute. Verified."
     },
     {
-      "title": "Project & Operations Coordinator",
-      "company": "INVNT",
-      "location": "New York, NY (hybrid)",
-      "url": "https://to.indeed.com/aavcvrrzr6fl",
+      "title": "Onboarding Specialist (Americas)",
+      "company": "Toggl",
+      "location": "Remote (US time zones)",
+      "url": "https://to.indeed.com/aay892bg9mlh",
       "source": "Indeed",
       "category": "art",
-      "note": "Coordinator at a live-events agency: freelancer onboarding, logistics, schedules and process docs. $65-72k, no degree listed, short train commute."
+      "note": "Customer onboarding and training at a time-tracking and project-planning software company. $60K, no degree listed. Verified."
     },
     {
-      "title": "Technical Support Specialist",
-      "company": "Gearfire",
+      "title": "Operations Specialist",
+      "company": "Roundtrip",
       "location": "Remote (US)",
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp8BChZTandiU2RIZFdNbVB5cEJ5M2lpZ0JREiQwMWEyMWQwYi0zZGIyLTdjZGItODUxNC04NTJlOGNmNTkxZGIaW0FBRWZfZzlqbWNEZFdIRENyWURNc3E5b1p6b0RtRFViVVR6bEp3OVBUZEtpSlB3Ym1PM0h4SU9wMG5qRklvTmNwYzY3Qk1aaE10TE82b2FRTnUzMkdxOTlrR1Ugya0FEAIYya0FImpodHRwczovL2NsaWNrLmFwcGNhc3QuaW8vdC9mV0lZZzdFVEFWNGxEWE0tM1Y2NHJ6QWFyZnc2VzBhbE1rSEVESml1MGVFYWVmRVh3TWF1QmFINllBMHlVTDdLP2NpZD1bY2xpY2tfaWRd&tsid=100000502",
-      "source": "ZipRecruiter",
+      "url": "https://to.indeed.com/aat68ymfpxq6",
+      "source": "Indeed",
       "category": "art",
-      "note": "Junior-tagged technical support at an e-commerce software company, remote-optional, $42.5-64k. Unverified."
+      "note": "SaaS ops role covering escalations, process docs, and support-staff onboarding. $60-70K, no degree listed. Verified."
     },
     {
-      "title": "Distribution Coordinator II",
-      "company": "J.B. Hunt",
-      "location": "Elizabeth, NJ",
-      "url": "https://to.indeed.com/aarx2srcr8m2",
+      "title": "Customer Success Associate",
+      "company": "Edstruments",
+      "location": "Remote (US)",
+      "url": "https://to.indeed.com/aasx44vzhdrq",
+      "source": "Indeed",
+      "category": "art",
+      "note": "Software onboarding and training role that uses Trello and HubSpot. $40-62K, no degree listed. Verified."
+    },
+    {
+      "title": "Associate Producer",
+      "company": "OtherSide Entertainment",
+      "location": "Remote (US)",
+      "url": "https://careers.otherside-e.com/jobs/85536-associate-producer",
+      "source": "Game boards",
+      "category": "art",
+      "note": "Associate production role at an Unreal Engine studio, remote, $60-80K. Unverified."
+    },
+    {
+      "title": "Associate Producer",
+      "company": "Gravity Well",
+      "location": "Remote (US)",
+      "url": "https://job-boards.greenhouse.io/gravitywell/jobs/5020076007",
+      "source": "Greenhouse",
+      "category": "art",
+      "note": "Associate producer at an indie studio, remote, $75-100K. Unverified."
+    },
+    {
+      "title": "3D Artist (Skins & Cosmetics)",
+      "company": "Crustacean Interactive",
+      "location": "Remote (US)",
+      "url": "https://www.workwithindies.com/careers/crustacean-interactive-3d-artist",
+      "source": "Work With Indies",
+      "category": "art",
+      "note": "Indie-studio 3D cosmetics artist, remote US, $20-30/hr. Unverified."
+    },
+    {
+      "title": "E-Commerce Associate Team Leader",
+      "company": "Whole Foods Market",
+      "location": "Metuchen, NJ",
+      "url": "https://to.indeed.com/aa2kxl9hlpxs",
       "source": "Indeed",
       "category": "ops",
-      "note": "Warehouse ops coordinator for receiving, inventory accuracy, carriers and safety. $69-86k, HS diploma plus experience; bachelor's only preferred. Short train commute."
+      "note": "Assistant department manager: team training, staffing, safety. No degree listed, short train commute. Verified."
     },
     {
-      "title": "Warehouse/Inventory Coordinator",
-      "company": "Interport Maintenance Co",
-      "location": "Newark, NJ",
-      "url": "https://workforcenow.cloud.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5804d40b-2992-4d62-a839-7f49cc7d1db3&ccId=19000101_000001&jobId=20903&source=ZR&lang=en_US",
-      "source": "ZipRecruiter / ADP",
+      "title": "Inventory Specialist",
+      "company": "RS Group",
+      "location": "Linden, NJ",
+      "url": "https://careers.rsgroup.com/job/Linden-Inventory-Specialist-NJ-07036/1461485833/",
+      "source": "ZipRecruiter",
       "category": "ops",
-      "note": "Full-time warehouse and inventory coordinator, $50-56k, short train commute. Unverified."
+      "note": "Inventory role at an industrial distributor, $42-48K, short train commute. Unverified."
     },
     {
-      "title": "Experience Coordinator",
-      "company": "CBRE (Experience by Industrious)",
-      "location": "New York, NY",
-      "url": "https://to.indeed.com/aalfk6gq9svg",
+      "title": "E-commerce Order Management & Customer Service Specialist",
+      "company": "Amrapur Warehousing",
+      "location": "Edison, NJ",
+      "url": "https://to.indeed.com/aax27yskvhbb",
       "source": "Indeed",
       "category": "ops",
-      "note": "Workplace operations: vendors, maintenance tickets, supply ordering and event setup. $55-61k, no degree listed, short train commute."
-    },
-    {
-      "title": "Stock Lead",
-      "company": "ONIVERSE",
-      "location": "New York, NY",
-      "url": "https://to.indeed.com/aalbygfbq97s",
-      "source": "Indeed",
-      "category": "ops",
-      "note": "Stockroom lead handling shipments, delivery checks and inventory control at a fashion retailer. $18-21/hr, HS diploma plus 1-2 years retail stockroom."
+      "note": "Order fulfillment, returns, and inventory sync in Shopify/ERP. $55-61K, short train commute. Verified."
     }
   ]
 }
