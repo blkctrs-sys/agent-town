@@ -1,100 +1,37 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-01T12:45:36Z",
-  "lastRun": "2026-11-30T12:48:53Z",
-  "summary": "Found 10 new roles: 7 art, 3 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-11-30.md",
+  "state": "done",
+  "updated": "2026-12-01T12:48:18Z",
+  "lastRun": "2026-12-01T12:48:18Z",
+  "summary": "Found 3 new roles: 2 art, 1 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-01.md",
   "items": [
     {
-      "title": "Office & Operations Coordinator",
-      "company": "Shark Byte Systems",
-      "location": "New York, NY",
-      "url": "https://to.indeed.com/aaxsjzy4fxzz",
+      "title": "Associate Production Coordinator, Online Infrastructure",
+      "company": "Rockstar Games",
+      "location": "Manhattan, NY",
+      "url": "https://job-boards.greenhouse.io/rockstargames/jobs/6558689003",
+      "source": "Career page",
+      "category": "art",
+      "note": "Associate-level production coordinator at a major game studio, about $60-73K, no degree mentioned, short train commute. Unverified."
+    },
+    {
+      "title": "Product Support Specialist",
+      "company": "Dutchie",
+      "location": "Remote (US)",
+      "url": "https://to.indeed.com/aabhdybclwqs",
       "source": "Indeed",
       "category": "art",
-      "note": "Tech-company ops role: Jira ticket triage, hardware purchasing, office vendors. $70-90K, no degree listed, short train commute. Verified."
+      "note": "Ticket-based software and hardware support at a POS/e-commerce tech company. $24.04/hr, 2+ yrs support, no degree. Verified."
     },
     {
-      "title": "Onboarding Specialist (Americas)",
-      "company": "Toggl",
-      "location": "Remote (US time zones)",
-      "url": "https://to.indeed.com/aay892bg9mlh",
-      "source": "Indeed",
-      "category": "art",
-      "note": "Customer onboarding and training at a time-tracking and project-planning software company. $60K, no degree listed. Verified."
-    },
-    {
-      "title": "Operations Specialist",
-      "company": "Roundtrip",
-      "location": "Remote (US)",
-      "url": "https://to.indeed.com/aat68ymfpxq6",
-      "source": "Indeed",
-      "category": "art",
-      "note": "SaaS ops role covering escalations, process docs, and support-staff onboarding. $60-70K, no degree listed. Verified."
-    },
-    {
-      "title": "Customer Success Associate",
-      "company": "Edstruments",
-      "location": "Remote (US)",
-      "url": "https://to.indeed.com/aasx44vzhdrq",
-      "source": "Indeed",
-      "category": "art",
-      "note": "Software onboarding and training role that uses Trello and HubSpot. $40-62K, no degree listed. Verified."
-    },
-    {
-      "title": "Associate Producer",
-      "company": "OtherSide Entertainment",
-      "location": "Remote (US)",
-      "url": "https://careers.otherside-e.com/jobs/85536-associate-producer",
-      "source": "Game boards",
-      "category": "art",
-      "note": "Associate production role at an Unreal Engine studio, remote, $60-80K. Unverified."
-    },
-    {
-      "title": "Associate Producer",
-      "company": "Gravity Well",
-      "location": "Remote (US)",
-      "url": "https://job-boards.greenhouse.io/gravitywell/jobs/5020076007",
-      "source": "Greenhouse",
-      "category": "art",
-      "note": "Associate producer at an indie studio, remote, $75-100K. Unverified."
-    },
-    {
-      "title": "3D Artist (Skins & Cosmetics)",
-      "company": "Crustacean Interactive",
-      "location": "Remote (US)",
-      "url": "https://www.workwithindies.com/careers/crustacean-interactive-3d-artist",
-      "source": "Work With Indies",
-      "category": "art",
-      "note": "Indie-studio 3D cosmetics artist, remote US, $20-30/hr. Unverified."
-    },
-    {
-      "title": "E-Commerce Associate Team Leader",
-      "company": "Whole Foods Market",
-      "location": "Metuchen, NJ",
-      "url": "https://to.indeed.com/aa2kxl9hlpxs",
+      "title": "Assistant Store Manager",
+      "company": "Piadi by La Piadineria",
+      "location": "Manhattan, NY",
+      "url": "https://to.indeed.com/aajdbltv8t6f",
       "source": "Indeed",
       "category": "ops",
-      "note": "Assistant department manager: team training, staffing, safety. No degree listed, short train commute. Verified."
-    },
-    {
-      "title": "Inventory Specialist",
-      "company": "RS Group",
-      "location": "Linden, NJ",
-      "url": "https://careers.rsgroup.com/job/Linden-Inventory-Specialist-NJ-07036/1461485833/",
-      "source": "ZipRecruiter",
-      "category": "ops",
-      "note": "Inventory role at an industrial distributor, $42-48K, short train commute. Unverified."
-    },
-    {
-      "title": "E-commerce Order Management & Customer Service Specialist",
-      "company": "Amrapur Warehousing",
-      "location": "Edison, NJ",
-      "url": "https://to.indeed.com/aax27yskvhbb",
-      "source": "Indeed",
-      "category": "ops",
-      "note": "Order fulfillment, returns, and inventory sync in Shopify/ERP. $55-61K, short train commute. Verified."
+      "note": "Restaurant second-in-command: scheduling, inventory ordering, training. Up to $66K + bonus, no degree, short train commute. Verified."
     }
   ]
 }
