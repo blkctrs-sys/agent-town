@@ -1,46 +1,55 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-03T12:46:01Z",
-  "lastRun": "2026-12-02T12:48:40Z",
-  "summary": "Found 4 new roles: 3 art, 1 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-02.md",
+  "state": "done",
+  "updated": "2026-12-03T12:49:13Z",
+  "lastRun": "2026-12-03T12:49:13Z",
+  "summary": "Found 5 new roles: 2 art, 3 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-03.md",
   "items": [
     {
-      "title": "Gaming Dev Platform T2 Support - Discord, Tickets",
-      "company": "ModSquad",
+      "title": "Associate QA Coordinator",
+      "company": "IllFonic",
       "location": "Remote (US)",
-      "url": "https://jobs.lever.co/modsquad/6bc90b6c-7f0b-43f8-a573-bc8f7c8200a1",
-      "source": "Career page",
+      "url": "https://www.careerbuilder.com/job-details/associate-qa-coordinator--79c46599-4317-4969-b56c-5ad9aa58a528",
+      "source": "CareerBuilder",
       "category": "art",
-      "note": "Remote tier-2 ticket and Discord support for a game-dev platform, contract, no degree mentioned. Unverified."
+      "note": "Associate-level QA coordination at a game studio (vendors, builds, Jira bug database), remote, no degree mentioned. Unverified."
     },
     {
-      "title": "Client Services Help Desk",
-      "company": "LISS Technologies",
+      "title": "IT Support Specialist",
+      "company": "TAA Apparel",
       "location": "Manhattan, NY",
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp8BChZIMkZyMnVZWHdMdml1N2tlZHk2cGhBEiQwMWEyMzZjYS1iMDRjLTdlYzgtYjE3NS02ZGI4MDZhMjQ3NzgaW0FBRlB6RTZfaWY5VDBEVkNHVGFCQXFYU18yb1BEZXJfcFBiWldRel9abVViemNjYnprd1dTS0JrZXY5dVY0ZEZXcWVKNWkxaW1UWDNlUXpxMGpBTDNrS0JBZE0gya0FEAIYya0FImpodHRwczovL2NsaWNrLmFwcGNhc3QuaW8vdC9ZcnR2U2Z1V3dWRXpENUZwQ216cHEtMVk3TkVyVEg0U1FLWE1XYnN1QWhpaldjRzlzTDBpRUhvX0t1RVlPajJJP2NpZD1bY2xpY2tfaWRd&tsid=100000502",
-      "source": "ZipRecruiter",
-      "category": "art",
-      "note": "Junior help desk at a managed IT services company, $44-59.5K, short train commute. Unverified."
-    },
-    {
-      "title": "Background Artist/3D Modeler (Freelance)",
-      "company": "WEBTOON Entertainment",
-      "location": "Remote (US) / El Segundo, CA",
-      "url": "https://to.indeed.com/aaj77zcnbpz9",
+      "url": "https://to.indeed.com/aa68jk8rj7x9",
       "source": "Indeed",
       "category": "art",
-      "note": "Freelance 3D environment sets for digital comics, Blender a plus, needs a 3D+2D background portfolio. Verified."
+      "note": "Ticket-based help desk and device setup role, from $45K, no degree listed, short train commute. Verified via Indeed details."
     },
     {
-      "title": "Assistant Manager",
-      "company": "bazza",
-      "location": "New York, NY",
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp8BChZMWXNZcy1Ub081M3lDNkpSdngwRzlBEiQwMWEyMzZjYS1hNTU3LTdiZDItODVmNy01ZTVkZTQyNjU5NmQaW0FBSDlzZkJGNks5VnZEeU1KdDZpZ2czRjdkWlZ2MjRfZTZPU0d6eTFzSlpobHRMUTdiWXk4OVk5VjFTSkZuSVJIMS0zV2E2YlJRb0hYX25iLTlxbGxVdlBtV0Egya0FEAEYya0F&tsid=100000502",
-      "source": "ZipRecruiter",
+      "title": "Operations Manager, A|X Armani Exchange Outlet",
+      "company": "Giorgio Armani",
+      "location": "Elizabeth, NJ",
+      "url": "https://to.indeed.com/aa8btv6ww8c8",
+      "source": "Indeed",
       "category": "ops",
-      "note": "Restaurant assistant manager in NYC, $75-78K, posted today; check location and requirements. Unverified."
+      "note": "Back-of-house stock room, merchandise flow and stock accuracy, $60-65K, no degree needed, short train commute. Verified via Indeed details."
+    },
+    {
+      "title": "Heavy Duty Parts Specialist (Parts Coordinator)",
+      "company": "Ryder System",
+      "location": "Elizabeth, NJ",
+      "url": "https://to.indeed.com/aa2bmystjnjt",
+      "source": "Indeed",
+      "category": "ops",
+      "note": "Parts ordering, receiving, inventory and purchase orders for one shop, $23-25/hr weekdays, HS diploma, short train commute. Verified via Indeed details."
+    },
+    {
+      "title": "Equipment Control Coordinator",
+      "company": "Yang Ming America Corp.",
+      "location": "Newark, NJ",
+      "url": "https://to.indeed.com/aasfrpzhbyyv",
+      "source": "Indeed",
+      "category": "ops",
+      "note": "Container inventory tracking and depot audits at a shipping line willing to train, $55-60K, degree not required, short train commute. Verified via Indeed details."
     }
   ]
 }
