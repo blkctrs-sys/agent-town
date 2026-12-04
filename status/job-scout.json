@@ -1,55 +1,64 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-04T12:45:23Z",
-  "lastRun": "2026-12-03T12:49:13Z",
-  "summary": "Found 5 new roles: 2 art, 3 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-03.md",
+  "state": "done",
+  "updated": "2026-12-04T12:48:57Z",
+  "lastRun": "2026-12-04T12:48:57Z",
+  "summary": "Found 6 new roles: 3 art, 3 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-04.md",
   "items": [
     {
-      "title": "Associate QA Coordinator",
-      "company": "IllFonic",
-      "location": "Remote (US)",
-      "url": "https://www.careerbuilder.com/job-details/associate-qa-coordinator--79c46599-4317-4969-b56c-5ad9aa58a528",
-      "source": "CareerBuilder",
-      "category": "art",
-      "note": "Associate-level QA coordination at a game studio (vendors, builds, Jira bug database), remote, no degree mentioned. Unverified."
-    },
-    {
-      "title": "IT Support Specialist",
-      "company": "TAA Apparel",
-      "location": "Manhattan, NY",
-      "url": "https://to.indeed.com/aa68jk8rj7x9",
-      "source": "Indeed",
-      "category": "art",
-      "note": "Ticket-based help desk and device setup role, from $45K, no degree listed, short train commute. Verified via Indeed details."
-    },
-    {
-      "title": "Operations Manager, A|X Armani Exchange Outlet",
-      "company": "Giorgio Armani",
-      "location": "Elizabeth, NJ",
-      "url": "https://to.indeed.com/aa8btv6ww8c8",
-      "source": "Indeed",
-      "category": "ops",
-      "note": "Back-of-house stock room, merchandise flow and stock accuracy, $60-65K, no degree needed, short train commute. Verified via Indeed details."
-    },
-    {
-      "title": "Heavy Duty Parts Specialist (Parts Coordinator)",
-      "company": "Ryder System",
-      "location": "Elizabeth, NJ",
-      "url": "https://to.indeed.com/aa2bmystjnjt",
-      "source": "Indeed",
-      "category": "ops",
-      "note": "Parts ordering, receiving, inventory and purchase orders for one shop, $23-25/hr weekdays, HS diploma, short train commute. Verified via Indeed details."
-    },
-    {
-      "title": "Equipment Control Coordinator",
-      "company": "Yang Ming America Corp.",
+      "title": "Desktop Support Specialist",
+      "company": "SDNA",
       "location": "Newark, NJ",
-      "url": "https://to.indeed.com/aasfrpzhbyyv",
+      "url": "https://to.indeed.com/aadc7wtbqx4h",
+      "source": "Indeed",
+      "category": "art",
+      "note": "Walk-up IT support: laptop imaging and setup, hardware swaps, asset inventory, and ticket records. $40–60K, no degree listed, short train commute. Verified via Indeed details."
+    },
+    {
+      "title": "Hands & Feet Support Engineer",
+      "company": "HGS",
+      "location": "Edison, NJ",
+      "url": "https://to.indeed.com/aasmwchyyk7l",
+      "source": "Indeed",
+      "category": "art",
+      "note": "Onsite end-user IT support following set SOPs, with ticket tracking. $60.6–80.1K, 2–3 years IT support asked, no degree listed, short train commute. Verified via Indeed details."
+    },
+    {
+      "title": "IT Service Desk Operations Coordinator (Temporary)",
+      "company": "SOLV Energy",
+      "location": "Edison, NJ",
+      "url": "https://solvenergy.wd1.myworkdayjobs.com/SOLV_External_Career/job/IT-Service-Desk-Operations-Coordinator--Temporary-Assignment-_J14403",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Coordination role on a corporate IT service desk, about $55–69K, posted this week, short train commute. Unverified."
+    },
+    {
+      "title": "2nd Shift Warehouse & Production Supervisor",
+      "company": "MB Cable (via Brazill Brothers)",
+      "location": "New Brunswick, NJ",
+      "url": "https://to.indeed.com/aawdrpw6dslj",
       "source": "Indeed",
       "category": "ops",
-      "note": "Container inventory tracking and depot audits at a shipping line willing to train, $55-60K, degree not required, short train commute. Verified via Indeed details."
+      "note": "Supervise and train a second-shift warehouse and production team. From $60K; leadership potential accepted, Spanish preferred. Short train commute. Verified via Indeed details."
+    },
+    {
+      "title": "Logistics Yard Coordinator (Wed–Sat nights)",
+      "company": "Target",
+      "location": "Perth Amboy, NJ",
+      "url": "https://to.indeed.com/aa9p4srrwtcj",
+      "source": "Indeed",
+      "category": "ops",
+      "note": "Trailer movement, yard audits, and trailer inventories at a distribution center. $20.82–37.45/hr, HS diploma, driver's license needed. Verified via Indeed details."
+    },
+    {
+      "title": "Transportation Coordinator",
+      "company": "US Foods",
+      "location": "Perth Amboy, NJ",
+      "url": "https://to.indeed.com/aaglwcwvf978",
+      "source": "Indeed",
+      "category": "ops",
+      "note": "Desk-based logistics support: driver and vendor calls, backhaul scheduling, Excel reports. From $24/hr, HS diploma; asks for 2 years warehouse admin work. Verified via Indeed details."
     }
   ]
 }
