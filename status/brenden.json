@@ -1,34 +1,9 @@
 {
   "agent": "brenden",
-  "state": "done",
-  "updated": "2026-11-29T12:04:03Z",
+  "state": "working",
+  "updated": "2026-12-06T12:03:26Z",
   "lastRun": "2026-11-29T12:04:03Z",
-  "summary": "Content desk done: 6 posts ready.",
+  "summary": "Working on the Sunday content desk.",
   "report": null,
-  "items": [
-    {
-      "title": "Post draft",
-      "category": "post"
-    },
-    {
-      "title": "Post draft",
-      "category": "post"
-    },
-    {
-      "title": "Post draft",
-      "category": "post"
-    },
-    {
-      "title": "Poll draft",
-      "category": "post"
-    },
-    {
-      "title": "Post draft",
-      "category": "post"
-    },
-    {
-      "title": "Post draft",
-      "category": "post"
-    }
-  ]
+  "items": []
 }
