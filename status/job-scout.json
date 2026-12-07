@@ -1,7 +1,7 @@
 {
   "agent": "job-scout",
-  "state": "done",
-  "updated": "2026-12-04T12:48:57Z",
+  "state": "working",
+  "updated": "2026-12-07T12:45:19Z",
   "lastRun": "2026-12-04T12:48:57Z",
   "summary": "Found 6 new roles: 3 art, 3 operations. 3 tailored resume drafts ready.",
   "report": "jobs/2026-12-04.md",
@@ -13,7 +13,7 @@
       "url": "https://to.indeed.com/aadc7wtbqx4h",
       "source": "Indeed",
       "category": "art",
-      "note": "Walk-up IT support: laptop imaging and setup, hardware swaps, asset inventory, and ticket records. $40–60K, no degree listed, short train commute. Verified via Indeed details."
+      "note": "Walk-up IT support: laptop imaging and setup, hardware swaps, asset inventory, and ticket records. $40\u201360K, no degree listed, short train commute. Verified via Indeed details."
     },
     {
       "title": "Hands & Feet Support Engineer",
@@ -22,7 +22,7 @@
       "url": "https://to.indeed.com/aasmwchyyk7l",
       "source": "Indeed",
       "category": "art",
-      "note": "Onsite end-user IT support following set SOPs, with ticket tracking. $60.6–80.1K, 2–3 years IT support asked, no degree listed, short train commute. Verified via Indeed details."
+      "note": "Onsite end-user IT support following set SOPs, with ticket tracking. $60.6\u201380.1K, 2\u20133 years IT support asked, no degree listed, short train commute. Verified via Indeed details."
     },
     {
       "title": "IT Service Desk Operations Coordinator (Temporary)",
@@ -31,7 +31,7 @@
       "url": "https://solvenergy.wd1.myworkdayjobs.com/SOLV_External_Career/job/IT-Service-Desk-Operations-Coordinator--Temporary-Assignment-_J14403",
       "source": "ZipRecruiter",
       "category": "art",
-      "note": "Coordination role on a corporate IT service desk, about $55–69K, posted this week, short train commute. Unverified."
+      "note": "Coordination role on a corporate IT service desk, about $55\u201369K, posted this week, short train commute. Unverified."
     },
     {
       "title": "2nd Shift Warehouse & Production Supervisor",
@@ -43,13 +43,13 @@
       "note": "Supervise and train a second-shift warehouse and production team. From $60K; leadership potential accepted, Spanish preferred. Short train commute. Verified via Indeed details."
     },
     {
-      "title": "Logistics Yard Coordinator (Wed–Sat nights)",
+      "title": "Logistics Yard Coordinator (Wed\u2013Sat nights)",
       "company": "Target",
       "location": "Perth Amboy, NJ",
       "url": "https://to.indeed.com/aa9p4srrwtcj",
       "source": "Indeed",
       "category": "ops",
-      "note": "Trailer movement, yard audits, and trailer inventories at a distribution center. $20.82–37.45/hr, HS diploma, driver's license needed. Verified via Indeed details."
+      "note": "Trailer movement, yard audits, and trailer inventories at a distribution center. $20.82\u201337.45/hr, HS diploma, driver's license needed. Verified via Indeed details."
     },
     {
       "title": "Transportation Coordinator",
