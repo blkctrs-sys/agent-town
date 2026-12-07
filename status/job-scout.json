@@ -1,64 +1,82 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-07T12:45:19Z",
-  "lastRun": "2026-12-04T12:48:57Z",
-  "summary": "Found 6 new roles: 3 art, 3 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-04.md",
+  "state": "done",
+  "updated": "2026-12-07T12:48:19Z",
+  "lastRun": "2026-12-07T12:48:19Z",
+  "summary": "Found 8 new roles: 4 art, 4 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-07.md",
   "items": [
     {
-      "title": "Desktop Support Specialist",
-      "company": "SDNA",
-      "location": "Newark, NJ",
-      "url": "https://to.indeed.com/aadc7wtbqx4h",
+      "title": "IT Desktop Support, Incident Technician",
+      "company": "Allied Digital Services",
+      "location": "New York, NY",
+      "url": "https://to.indeed.com/aayclf4x6s4z",
       "source": "Indeed",
       "category": "art",
-      "note": "Walk-up IT support: laptop imaging and setup, hardware swaps, asset inventory, and ticket records. $40\u201360K, no degree listed, short train commute. Verified via Indeed details."
+      "note": "Desktop and app support with every incident tracked in a ticketing system. $22–24/hr with benefits, no degree listed, rotating on-call. Short train commute. Verified via Indeed details."
     },
     {
-      "title": "Hands & Feet Support Engineer",
-      "company": "HGS",
-      "location": "Edison, NJ",
-      "url": "https://to.indeed.com/aasmwchyyk7l",
-      "source": "Indeed",
-      "category": "art",
-      "note": "Onsite end-user IT support following set SOPs, with ticket tracking. $60.6\u201380.1K, 2\u20133 years IT support asked, no degree listed, short train commute. Verified via Indeed details."
-    },
-    {
-      "title": "IT Service Desk Operations Coordinator (Temporary)",
-      "company": "SOLV Energy",
-      "location": "Edison, NJ",
-      "url": "https://solvenergy.wd1.myworkdayjobs.com/SOLV_External_Career/job/IT-Service-Desk-Operations-Coordinator--Temporary-Assignment-_J14403",
+      "title": "IT Desktop Support (Manhattan)",
+      "company": "Union Health Center",
+      "location": "New York, NY",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/0CD1F6585DE23B0D9DBCF452168E747D/jobs/225420",
       "source": "ZipRecruiter",
       "category": "art",
-      "note": "Coordination role on a corporate IT service desk, about $55\u201369K, posted this week, short train commute. Unverified."
+      "note": "Onsite desktop support at a health center, $46–54K full-time. Short train commute. Unverified."
     },
     {
-      "title": "2nd Shift Warehouse & Production Supervisor",
-      "company": "MB Cable (via Brazill Brothers)",
+      "title": "IT desktop support, EUC support – Hands & Feet Support",
+      "company": "JOAN Technologies",
+      "location": "Edison, NJ",
+      "url": "https://to.indeed.com/aag7k7syhqgk",
+      "source": "Indeed",
+      "category": "art",
+      "note": "Onsite end-user support for 80–100 users under set SOPs. $73.8–95K contract, 2–3 years IT support asked, no degree listed. Likely the same seat as the Dec 4 HGS role. Verified via Indeed details."
+    },
+    {
+      "title": "IT HelpDesk Analyst (Part-Time)",
+      "company": "Secur-Serv",
       "location": "New Brunswick, NJ",
-      "url": "https://to.indeed.com/aawdrpw6dslj",
-      "source": "Indeed",
-      "category": "ops",
-      "note": "Supervise and train a second-shift warehouse and production team. From $60K; leadership potential accepted, Spanish preferred. Short train commute. Verified via Indeed details."
+      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpMBChZ2QWxNd1k1enNjTDhNM3BTMWxaWXd3EiQwMWEyNTA4YS0zNDczLTdkZjEtODMxMi1lNGI1MGUyZDljNzQaT0FBRTVyWmRzSWttblE1VHhwM0VxanpTdW9vSTFPV0RNTi1iUHBFUXBBTDNoYnF2WER5OVhiWUdjMGVWRV9KVGZYU2hDaVZTc3E2WnNiZjQgya0FEAEYya0F&tsid=100000502",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Part-time junior help desk role, about $50–56K annualized. Short train commute. Unverified."
     },
     {
-      "title": "Logistics Yard Coordinator (Wed\u2013Sat nights)",
-      "company": "Target",
-      "location": "Perth Amboy, NJ",
-      "url": "https://to.indeed.com/aa9p4srrwtcj",
+      "title": "Kitchen Manager",
+      "company": "Nola Social",
+      "location": "Linden, NJ",
+      "url": "https://to.indeed.com/aaxtqtx8jqns",
       "source": "Indeed",
       "category": "ops",
-      "note": "Trailer movement, yard audits, and trailer inventories at a distribution center. $20.82\u201337.45/hr, HS diploma, driver's license needed. Verified via Indeed details."
+      "note": "Runs kitchen operations: inventory control, ordering, food costs, shifts, and training. $55.8–67.3K, no degree listed. Short train commute. Verified via Indeed details."
     },
     {
-      "title": "Transportation Coordinator",
-      "company": "US Foods",
-      "location": "Perth Amboy, NJ",
-      "url": "https://to.indeed.com/aaglwcwvf978",
+      "title": "Kitchen Manager",
+      "company": "Barchino",
+      "location": "Jersey City, NJ",
+      "url": "https://to.indeed.com/aatprx44qdqg",
       "source": "Indeed",
       "category": "ops",
-      "note": "Desk-based logistics support: driver and vendor calls, backhaul scheduling, Excel reports. From $24/hr, HS diploma; asks for 2 years warehouse admin work. Verified via Indeed details."
+      "note": "Daytime kitchen manager: workflow, staff, inventory tracking, food safety. $23–25/hr, no degree listed. Short train commute (via PATH). Verified via Indeed details."
+    },
+    {
+      "title": "Inventory Coordinator, R2N",
+      "company": "Blue Nile (Signet Jewelers)",
+      "location": "New York, NY",
+      "url": "https://signetjewelers.wd1.myworkdayjobs.com/BlueNile/job/Inventory-Coordinator--R2N_REQ_84783",
+      "source": "ZipRecruiter",
+      "category": "ops",
+      "note": "Full-time inventory coordinator at an online jewelry retailer, $48–52K. Short train commute. Unverified."
+    },
+    {
+      "title": "E-Commerce Inventory Coordinator",
+      "company": "Mint Market",
+      "location": "Jersey City, NJ",
+      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChZJTDFnRF9YajZNMENzMHo0WTE3MTVnEiQwMWEyNTA4YS0yNDFhLTc0NGEtYjA1ZC0xYjE3ZDgyOTA4OWQaUEFBRmVnX2JYUWwwaHhWMzY5bDllS2hoX3RndDJ0Qm9saEFnQ3o4WUJqMjI0RXpiYTV5UlRvMDVJVXhjSHBlaF96N0JYYlpWMW9uNC1XV2M3IMmtBRABGMmtBQ%3D%3D&tsid=100000502",
+      "source": "ZipRecruiter",
+      "category": "ops",
+      "note": "Part-time e-commerce inventory role, about $36–48K annualized. Short train commute (via PATH). Unverified."
     }
   ]
 }
