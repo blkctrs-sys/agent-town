@@ -1,46 +1,55 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-09T12:45:23Z",
-  "lastRun": "2026-12-08T12:47:57Z",
-  "summary": "Found 4 new roles: 3 art, 1 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-08.md",
+  "state": "done",
+  "updated": "2026-12-09T12:47:52Z",
+  "lastRun": "2026-12-09T12:47:52Z",
+  "summary": "Found 5 new roles: 3 art, 2 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-09.md",
   "items": [
     {
-      "title": "Technical Support Specialist - Level II",
-      "company": "Vibrant Emotional Health",
+      "title": "Technical Support Specialist",
+      "company": "Noble Flight Simulation",
       "location": "Remote (US)",
-      "url": "https://to.indeed.com/aalvwql9yspp",
+      "url": "https://to.indeed.com/aa6w2wwldgyh",
       "source": "Indeed",
       "category": "art",
-      "note": "Remote tier 2 tech support with ticket work and knowledge-base docs. $36.92\u201349.39/hr, degree or extra experience accepted, evening shift. Verified via Indeed details."
+      "note": "Fully remote tech support at a flight-sim company: hardware, networking, ticket logs, knowledge-base guides. $35–65K, 1–2 weekends a month, no degree listed. Verified via Indeed details."
     },
     {
-      "title": "Junior IT Helpdesk Technician",
-      "company": "Revivn",
-      "location": "New York, NY",
-      "url": "https://boards.greenhouse.io/revivn/jobs/5316019007",
+      "title": "Project Coordinator",
+      "company": "LAZ Parking",
+      "location": "Remote (US)",
+      "url": "https://to.indeed.com/aacftrmtk8gt",
+      "source": "Indeed",
+      "category": "art",
+      "note": "Remote PMO coordinator: Monday.com boards, action items, status reports, SharePoint. $55–65K, degree or equivalent experience. Verified via Indeed details."
+    },
+    {
+      "title": "Client Support Specialist",
+      "company": "Sportradar",
+      "location": "Remote (US)",
+      "url": "https://jobs.smartrecruiters.com/Sportradar/744000165262709-client-support-specialist",
       "source": "ZipRecruiter",
       "category": "art",
-      "note": "Junior on-site help desk at a tech hardware company, $52\u201356K. Short train commute. Unverified."
+      "note": "Fully remote client support at a sports data tech company, about $39.5–53K, likely evening shifts. Unverified."
     },
     {
-      "title": "IT Service Desk Analyst",
-      "company": "People Inc.",
-      "location": "New York, NY",
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpMBChZ6NFIzUzQ0X1VKMEUwc3lWWDNYR0VBEiQwMWEyNTViMC04YmE2LTcxOTAtYWNiOC01YzI1ZGMzNDAyZmIaT0FBRi1ZTkJnTGFKQkNrYkhnOUxZRmNjVExZaDg1bzFaR1Mwbk9hYVF6M0ZZRzZlLWJLcnp5VzBzc3Q4bTJtQ3hDWkZlWjVWWlRUNGxTcWcgya0FEAEYya0F&tsid=100000502",
-      "source": "ZipRecruiter",
-      "category": "art",
-      "note": "On-site service desk analyst at a digital media company, about $72K. Short train commute. Unverified."
-    },
-    {
-      "title": "Full-Time Store Manager Trainee",
-      "company": "ALDI",
-      "location": "Shrewsbury, NJ",
-      "url": "https://to.indeed.com/aannq2dnhm4b",
+      "title": "Inventory Specialist",
+      "company": "RS Integrated Supply",
+      "location": "Linden, NJ",
+      "url": "https://to.indeed.com/aa92bm7g6stn",
       "source": "Indeed",
       "category": "ops",
-      "note": "Paid store manager training path: scheduling, training staff, inventory and loss control. $31.75/hr, no degree. Training rotates stores. Verified via Indeed details."
+      "note": "Storeroom receiving, cycle counts, and stock accuracy, $21–24/hr. No degree; needs a license and TWIC card. Short train commute. Verified via Indeed details."
+    },
+    {
+      "title": "Store Manager In Training",
+      "company": "CVS Health",
+      "location": "Plainsboro, NJ",
+      "url": "https://to.indeed.com/aajr82n8xmvv",
+      "source": "Indeed",
+      "category": "ops",
+      "note": "16-week paid path to store manager, $18.50–26.25/hr. Degree preferred or experience instead. Near a train station. Verified via Indeed details."
     }
   ]
 }
