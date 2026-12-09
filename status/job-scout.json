@@ -1,7 +1,7 @@
 {
   "agent": "job-scout",
-  "state": "done",
-  "updated": "2026-12-08T12:47:57Z",
+  "state": "working",
+  "updated": "2026-12-09T12:45:23Z",
   "lastRun": "2026-12-08T12:47:57Z",
   "summary": "Found 4 new roles: 3 art, 1 operations. 3 tailored resume drafts ready.",
   "report": "jobs/2026-12-08.md",
@@ -13,7 +13,7 @@
       "url": "https://to.indeed.com/aalvwql9yspp",
       "source": "Indeed",
       "category": "art",
-      "note": "Remote tier 2 tech support with ticket work and knowledge-base docs. $36.92–49.39/hr, degree or extra experience accepted, evening shift. Verified via Indeed details."
+      "note": "Remote tier 2 tech support with ticket work and knowledge-base docs. $36.92\u201349.39/hr, degree or extra experience accepted, evening shift. Verified via Indeed details."
     },
     {
       "title": "Junior IT Helpdesk Technician",
@@ -22,7 +22,7 @@
       "url": "https://boards.greenhouse.io/revivn/jobs/5316019007",
       "source": "ZipRecruiter",
       "category": "art",
-      "note": "Junior on-site help desk at a tech hardware company, $52–56K. Short train commute. Unverified."
+      "note": "Junior on-site help desk at a tech hardware company, $52\u201356K. Short train commute. Unverified."
     },
     {
       "title": "IT Service Desk Analyst",
