@@ -1,7 +1,7 @@
 {
   "agent": "job-scout",
-  "state": "done",
-  "updated": "2026-12-09T12:47:52Z",
+  "state": "working",
+  "updated": "2026-12-10T12:45:13Z",
   "lastRun": "2026-12-09T12:47:52Z",
   "summary": "Found 5 new roles: 3 art, 2 operations. 3 tailored resume drafts ready.",
   "report": "jobs/2026-12-09.md",
@@ -13,7 +13,7 @@
       "url": "https://to.indeed.com/aa6w2wwldgyh",
       "source": "Indeed",
       "category": "art",
-      "note": "Fully remote tech support at a flight-sim company: hardware, networking, ticket logs, knowledge-base guides. $35–65K, 1–2 weekends a month, no degree listed. Verified via Indeed details."
+      "note": "Fully remote tech support at a flight-sim company: hardware, networking, ticket logs, knowledge-base guides. $35\u201365K, 1\u20132 weekends a month, no degree listed. Verified via Indeed details."
     },
     {
       "title": "Project Coordinator",
@@ -22,7 +22,7 @@
       "url": "https://to.indeed.com/aacftrmtk8gt",
       "source": "Indeed",
       "category": "art",
-      "note": "Remote PMO coordinator: Monday.com boards, action items, status reports, SharePoint. $55–65K, degree or equivalent experience. Verified via Indeed details."
+      "note": "Remote PMO coordinator: Monday.com boards, action items, status reports, SharePoint. $55\u201365K, degree or equivalent experience. Verified via Indeed details."
     },
     {
       "title": "Client Support Specialist",
@@ -31,7 +31,7 @@
       "url": "https://jobs.smartrecruiters.com/Sportradar/744000165262709-client-support-specialist",
       "source": "ZipRecruiter",
       "category": "art",
-      "note": "Fully remote client support at a sports data tech company, about $39.5–53K, likely evening shifts. Unverified."
+      "note": "Fully remote client support at a sports data tech company, about $39.5\u201353K, likely evening shifts. Unverified."
     },
     {
       "title": "Inventory Specialist",
@@ -40,7 +40,7 @@
       "url": "https://to.indeed.com/aa92bm7g6stn",
       "source": "Indeed",
       "category": "ops",
-      "note": "Storeroom receiving, cycle counts, and stock accuracy, $21–24/hr. No degree; needs a license and TWIC card. Short train commute. Verified via Indeed details."
+      "note": "Storeroom receiving, cycle counts, and stock accuracy, $21\u201324/hr. No degree; needs a license and TWIC card. Short train commute. Verified via Indeed details."
     },
     {
       "title": "Store Manager In Training",
@@ -49,7 +49,7 @@
       "url": "https://to.indeed.com/aajr82n8xmvv",
       "source": "Indeed",
       "category": "ops",
-      "note": "16-week paid path to store manager, $18.50–26.25/hr. Degree preferred or experience instead. Near a train station. Verified via Indeed details."
+      "note": "16-week paid path to store manager, $18.50\u201326.25/hr. Degree preferred or experience instead. Near a train station. Verified via Indeed details."
     }
   ]
 }
