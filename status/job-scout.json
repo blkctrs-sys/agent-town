@@ -1,73 +1,37 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-11T12:35:20Z",
-  "lastRun": "2026-12-10T12:48:05Z",
-  "summary": "Found 7 new roles: 2 art, 5 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-10.md",
+  "state": "done",
+  "updated": "2026-12-11T12:37:47Z",
+  "lastRun": "2026-12-11T12:37:47Z",
+  "summary": "Found 3 new roles: 1 art, 2 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-11.md",
   "items": [
     {
-      "title": "Technical Support Specialist (West Coast)",
-      "company": "Workyard",
-      "location": "Remote (US)",
-      "url": "https://jobs.ashbyhq.com/workyard/51fde5a7-4937-4fe8-9827-3f9f42963b54",
-      "source": "ZipRecruiter",
+      "title": "Help Desk Analyst",
+      "company": "Community Options",
+      "location": "Princeton, NJ",
+      "url": "https://to.indeed.com/aawgfwc2z8lf",
+      "source": "Indeed",
       "category": "art",
-      "note": "Entry-level remote support role at a construction-software company; about 1+ year of support experience, no degree mentioned. West Coast hours. Unverified."
+      "note": "Entry-level help desk role at a non-profit: tickets, Windows troubleshooting, documentation. About 1 year of IT experience, no degree listed, $45–50K. Needs a driver's license. Verified via Indeed details."
     },
     {
-      "title": "Service Coordinator",
-      "company": "Everon",
-      "location": "Edison, NJ",
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp8BChY4WFM4WkV0RWp1MmNGaUZSa2w0TDd3EiQwMWEyNWZmZC0zMmM5LTcxN2EtODdlNC00NDYyMDNhMjU3NDAaW0FBRkF3bnAzM0hpbTY2ajVmLTlFbW5keEtvTVA4XzVibnpDMmN1dkNGTFdKeGxNSkZwRUpaZk9PTE93cUM4RXFVajJGVEdTOWtPbDNSd2MyRnZ3cDZKQ0t5OHMgya0FEAIYya0FImpodHRwczovL2NsaWNrLmFwcGNhc3QuaW8vdC9kal92QURtSWJaUjhadXFGMjdySFRvTEFqUExmalk1bTl3MkpwaEF1TnNKSlhiRGgxN2pQeS1pNHBaSENXTVFUP2NpZD1bY2xpY2tfaWRd&tsid=100000502",
-      "source": "ZipRecruiter",
-      "category": "art",
-      "note": "Service coordination at a security and fire-systems tech company, about $40\u201367K. Short train commute. Unverified."
-    },
-    {
-      "title": "Inventory Coordinator",
-      "company": "HOS Global Foods",
-      "location": "Edison, NJ",
-      "url": "https://to.indeed.com/aa7kjlrwrlk9",
+      "title": "Warehouse Lead",
+      "company": "Performance Foodservice",
+      "location": "Elizabeth, NJ",
+      "url": "https://to.indeed.com/aa82hkgy7ghr",
       "source": "Indeed",
       "category": "ops",
-      "note": "Stock checks, PO tracking, vendor follow-up, and receiving at a specialty-food wholesaler. Degree preferred, not required. Short train commute. Verified via Indeed details."
+      "note": "Leads a warehouse crew at a food distributor, $26–33/hr. HS diploma or equivalent experience; forklift certification preferred, not required. Short train commute. Verified via Indeed details."
     },
     {
-      "title": "Central Supply Coordinator",
-      "company": "Meadowbrook Respiratory and Nursing Center",
-      "location": "Matawan, NJ",
-      "url": "https://to.indeed.com/aapwthfgbxxc",
-      "source": "Indeed",
-      "category": "ops",
-      "note": "Runs central supply ordering, receiving, restocking, and invoice reconciliation. High school diploma only. On the coast rail line. Verified via Indeed details."
-    },
-    {
-      "title": "Inventory Control Associate",
-      "company": "Sun Pharmaceutical Industries",
-      "location": "New Brunswick, NJ",
-      "url": "https://careers.sunpharma.com/job/New-Brunswick-Inventory-Control-Associate/62202144/",
-      "source": "ZipRecruiter",
-      "category": "ops",
-      "note": "Inventory control at a pharmaceutical site, about $40\u201344K with benefits. Short train commute. Unverified."
-    },
-    {
-      "title": "Assistant Manager, Inventory",
-      "company": "The RealReal",
-      "location": "Perth Amboy, NJ",
-      "url": "https://to.indeed.com/aazkdzmqdqnv",
-      "source": "Indeed",
-      "category": "ops",
-      "note": "Leads putaway and cycle counts at a luxury resale warehouse, about $60\u201381K, no degree listed. A stretch: asks for 3+ years leading 20+ people. Verified via Indeed details."
-    },
-    {
-      "title": "Merch Production Coordinator",
-      "company": "A to Z Media",
+      "title": "Relocation Project Coordinator",
+      "company": "JLL",
       "location": "New York, NY",
-      "url": "https://to.indeed.com/aabhcnptkjr4",
+      "url": "https://to.indeed.com/aasvcw7wjcf4",
       "source": "Indeed",
       "category": "ops",
-      "note": "Vendor, PO, timeline, and inventory coordination for music merch, $45\u201365K, no degree listed. A stretch: asks for 2\u20134 years. Verified via Indeed details."
+      "note": "Office-move project coordinator: schedules, budgets, vendor bidding, client updates. $54.9–65K, college preferred not required. A stretch: asks for 3 years corporate plus supervisory experience. Verified via Indeed details."
     }
   ]
 }
