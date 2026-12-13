@@ -1,9 +1,9 @@
 {
   "agent": "brenden",
-  "state": "working",
-  "updated": "2026-12-13T12:03:31Z",
-  "lastRun": "2026-12-06T12:03:49Z",
-  "summary": "Brenden is working on the Sunday content desk.",
+  "state": "done",
+  "updated": "2026-12-13T12:03:54Z",
+  "lastRun": "2026-12-13T12:03:54Z",
+  "summary": "Content desk done: 5 posts ready.",
   "report": null,
   "items": [
     {
@@ -25,10 +25,6 @@
     {
       "title": "Post draft",
       "category": "post"
-    },
-    {
-      "title": "Newsletter draft",
-      "category": "newsletter"
     }
   ]
 }
