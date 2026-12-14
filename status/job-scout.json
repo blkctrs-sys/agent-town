@@ -1,37 +1,46 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-14T12:35:22Z",
-  "lastRun": "2026-12-11T12:37:47Z",
-  "summary": "Found 3 new roles: 1 art, 2 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-11.md",
+  "state": "done",
+  "updated": "2026-12-14T12:37:56Z",
+  "lastRun": "2026-12-14T12:37:56Z",
+  "summary": "Found 4 new roles: 2 art, 2 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-14.md",
   "items": [
     {
-      "title": "Help Desk Analyst",
-      "company": "Community Options",
-      "location": "Princeton, NJ",
-      "url": "https://to.indeed.com/aawgfwc2z8lf",
+      "title": "Technical Analyst / Desktop Support",
+      "company": "Key Systems",
+      "location": "New York, NY",
+      "url": "https://to.indeed.com/aatccrdxcsq2",
       "source": "Indeed",
       "category": "art",
-      "note": "Entry-level help desk role at a non-profit: tickets, Windows troubleshooting, documentation. About 1 year of IT experience, no degree listed, $45–50K. Needs a driver's license. Verified via Indeed details."
+      "note": "Help desk role in Manhattan: phone, walk-in and on-site support, ticket tracking, PC installs, knowledge base. $30/hr, 2 years preferred, no degree listed. Verified via Indeed details."
     },
     {
-      "title": "Warehouse Lead",
-      "company": "Performance Foodservice",
-      "location": "Elizabeth, NJ",
-      "url": "https://to.indeed.com/aa82hkgy7ghr",
+      "title": "IT Help Desk Support / End User Support",
+      "company": "Cinter Networks",
+      "location": "New York, NY",
+      "url": "https://to.indeed.com/aa2cnqkxlnbn",
+      "source": "Indeed",
+      "category": "art",
+      "note": "On-site end-user support: Windows and Microsoft 365 troubleshooting, access requests, hardware, documentation. $28–34/hr, degree or equivalent experience. Verified via Indeed details."
+    },
+    {
+      "title": "Inventory Specialist",
+      "company": "Fashionphile",
+      "location": "New York, NY",
+      "url": "https://to.indeed.com/aawnbq9qxjr2",
       "source": "Indeed",
       "category": "ops",
-      "note": "Leads a warehouse crew at a food distributor, $26–33/hr. HS diploma or equivalent experience; forklift certification preferred, not required. Short train commute. Verified via Indeed details."
+      "note": "Entry-level inventory control at a luxury resale company: cycle counts, order pulls, put-away. From $19/hr with benefits, no degree needed. Near Penn Station. Verified via Indeed details."
     },
     {
-      "title": "Relocation Project Coordinator",
+      "title": "Project Coordinator",
       "company": "JLL",
       "location": "New York, NY",
-      "url": "https://to.indeed.com/aasvcw7wjcf4",
+      "url": "https://to.indeed.com/aag2fjhgh7ft",
       "source": "Indeed",
       "category": "ops",
-      "note": "Office-move project coordinator: schedules, budgets, vendor bidding, client updates. $54.9–65K, college preferred not required. A stretch: asks for 3 years corporate plus supervisory experience. Verified via Indeed details."
+      "note": "Project team coordinator: status summaries, contracts, compliance audits, KPI tracking. $80–97K, degree or equivalent. A stretch: prefers construction and Oracle experience. Verified via Indeed details."
     }
   ]
 }

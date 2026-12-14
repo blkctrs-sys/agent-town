@@ -1,132 +1,6 @@
 {
   "jobs": [
     {
-      "url": "https://alderongames.com/work-with-us/production-assistant",
-      "title": "Production Assistant (contract)",
-      "company": "Alderon Games",
-      "firstSeen": "2026-10-12"
-    },
-    {
-      "url": "https://builtin.com/job/game-development-quality-assurance-tester/3605363",
-      "title": "Game Development Quality Assurance Tester",
-      "company": "Tripwire Interactive",
-      "firstSeen": "2026-10-12"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpwBChZPbUMtRG5HdEJCX0c5S3pCMGkydEtBEiQwMWExMmZlNi1mMDcwLTc0YzAtOWFlZC1jMjdhOWEzNjQ0MWYaWEFBSEo1LXpZcnZIT3dnNDQyclRiNFVQdC1EZkdkS3hMZ3VmV3lEaHRfcXAzcUZOY0ItLUV6YnFaQl9sMWZrVlVycGpzOTA2VE1KUHRkdEtzS0lUS1BUakogya0FEAEYya0F&tsid=100000502",
-      "title": "Customer Support Associate",
-      "company": "Empower",
-      "firstSeen": "2026-10-12"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChZpRzVDMm4tQ3pfUVYzS29ldG5aWlNREiQwMWExMmZlNi1jMzZmLTcwNjYtOTBiZS04OWM0NDY0YjhiMGMaUEFBSGZuZ3pQMjdVWlB6OG9kdlFnREVfeXBxMnc1dVdrekFkSjdVNXBDWEpmNW1TY2tZN0VzaDdBbFdsT1EyRlNZS01JYjdFWTE4N3FKc3JlIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
-      "title": "IT Equipment Inventory Coordinator",
-      "company": "High Bridge Consulting LLC",
-      "firstSeen": "2026-10-12"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChZaMEJIbUI3S2xHZ3FUTW9vOU5hSUhREiQwMWExMzUxMC1jMTU4LTdkMTktYTYyNS0xMjE2ZWQ2ZjIxM2QaUEFBRkxXdXFrNE16T2ZsamdpSW9kWWRpU19idDVCV3hIN2VsbTlRSUZQdmRhRWpueEdWdXpZWkpNbk9hNGxxUkZ6eDRwNFZwWVBVVmtvajhIIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
-      "title": "Technical Support Specialist",
-      "company": "PatientNow",
-      "firstSeen": "2026-10-13"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp8BChZ3WFRQcFo3RF9KcGRJWkFEd1JUblZREiQwMWExMzUxMC1jMTU4LTdkMjktOTI0OS0xM2E1ZjZjNjAwMzkaW0FBSEpfd05zZ2RoNUJpZTRpRklXeDFQUW1RNnRkU0kyeVVnZGprZlR6VlI2UDk5YTJNN1hzeGM1Y3dENmt3LVZiUThmUHc1REdBTGNVRmJ2ZjJHZ0xCRGpVdTggya0FEAEYya0F&tsid=100000502",
-      "title": "Technical Support Representative",
-      "company": "TouchTone Communications",
-      "firstSeen": "2026-10-13"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChZMelN6bHZ3dnZ6XzdpVXVKVEROVEtREiQwMWExMzUxMC1jMTZiLTdkZGEtYjVjZi1kOGUzZjhlY2UyZDIaUEFBRjVuLUJFcWRwZVdYZmd6Q0RsalJ3eDZuNXMwVGpCbmFXSDYyTDFtX001VnNCYjFyRmFrZ2VPV2hFZU5xRG1SZjVLQ3NuWkhrY1hhWFFzIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
-      "title": "Customer Support Specialist",
-      "company": "Facilitron",
-      "firstSeen": "2026-10-13"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChZ3Ym1HeEpLUF9jRnU3V2NTMy1fTkpREiQwMWExMzUxMS0wMTg0LTc0YjctYjU2MC1lZjUzNjIwOTU0M2YaUEFBRmlaS19MeXZSbE5uNjFFcEZNVHB1dFpZOWRDbHdMbGhUWFhCckhxTy1RV1RlRGdWQkFzaXliU0FkMTI5eU9FaEt2Q2cxRHRyaUhJbzFQIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
-      "title": "Junior QA Tester",
-      "company": "Seneca Resources Company, LLC",
-      "firstSeen": "2026-10-13"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp8BChZJcXQzQnZTWGpoanNpMVJ1UUd6QmlREiQwMWExMzUxMC05YzRiLTdlYmYtOGZkYi0xYzdmYzliNjAzMWUaW0FBRTMxRFFLTXF1U2FqSzBmd2lnVjA1SWRZdDYtRTJMV0dUXzVSWGdzanhBMUE5R1VxRENNRUo0SXM5MW5CblpkS2kySXlzaTk4d2NhMWtzZ2M5R2o2eE5lRTggya0FEAEYya0F&tsid=100000502",
-      "title": "Inventory Asset Tagger",
-      "company": "Insight Global",
-      "firstSeen": "2026-10-13"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChZaMEJIbUI3S2xHZ3FUTW9vOU5hSUhREiQwMWExMzUxMC1jMTU4LTdkMTktYTYyNS0xMjE2ZWQ2ZjIxM2QaUEFBRkxXdXFrNE16T2ZsamdpSW9kWWRpU19idDVCV3hIN2VsbTlRSUZQdmRhRWpueEdWdXpZWkpNbk9hNGxxUkZ6eDRwNFZwWVBVVmtvajhIIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
-      "title": "Technical Support Specialist",
-      "company": "PatientNow",
-      "firstSeen": "2026-10-13"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp8BChZ3WFRQcFo3RF9KcGRJWkFEd1JUblZREiQwMWExMzUxMC1jMTU4LTdkMjktOTI0OS0xM2E1ZjZjNjAwMzkaW0FBSEpfd05zZ2RoNUJpZTRpRklXeDFQUW1RNnRkU0kyeVVnZGprZlR6VlI2UDk5YTJNN1hzeGM1Y3dENmt3LVZiUThmUHc1REdBTGNVRmJ2ZjJHZ0xCRGpVdTggya0FEAEYya0F&tsid=100000502",
-      "title": "Technical Support Representative",
-      "company": "TouchTone Communications",
-      "firstSeen": "2026-10-13"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChZMelN6bHZ3dnZ6XzdpVXVKVEROVEtREiQwMWExMzUxMC1jMTZiLTdkZGEtYjVjZi1kOGUzZjhlY2UyZDIaUEFBRjVuLUJFcWRwZVdYZmd6Q0RsalJ3eDZuNXMwVGpCbmFXSDYyTDFtX001VnNCYjFyRmFrZ2VPV2hFZU5xRG1SZjVLQ3NuWkhrY1hhWFFzIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
-      "title": "Customer Support Specialist",
-      "company": "Facilitron",
-      "firstSeen": "2026-10-13"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChZ3Ym1HeEpLUF9jRnU3V2NTMy1fTkpREiQwMWExMzUxMS0wMTg0LTc0YjctYjU2MC1lZjUzNjIwOTU0M2YaUEFBRmlaS19MeXZSbE5uNjFFcEZNVHB1dFpZOWRDbHdMbGhUWFhCckhxTy1RV1RlRGdWQkFzaXliU0FkMTI5eU9FaEt2Q2cxRHRyaUhJbzFQIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
-      "title": "Junior QA Tester",
-      "company": "Seneca Resources Company, LLC",
-      "firstSeen": "2026-10-13"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp8BChZJcXQzQnZTWGpoanNpMVJ1UUd6QmlREiQwMWExMzUxMC05YzRiLTdlYmYtOGZkYi0xYzdmYzliNjAzMWUaW0FBRTMxRFFLTXF1U2FqSzBmd2lnVjA1SWRZdDYtRTJMV0dUXzVSWGdzanhBMUE5R1VxRENNRUo0SXM5MW5CblpkS2kySXlzaTk4d2NhMWtzZ2M5R2o2eE5lRTggya0FEAEYya0F&tsid=100000502",
-      "title": "Inventory Asset Tagger",
-      "company": "Insight Global",
-      "firstSeen": "2026-10-13"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChZKX2t6WFNwU2pQZHdFb19iU2J2V3JREiQwMWExM2EzNy05YTFlLTc1MTctYjRkMy00ZDdhNDgyOTBmMDEaUEFBRVJZZ1pwdDZmbmxjT053Rl90RmpaR3lxVm9sa3dteFVpaFJYWG9RUzlfN2dLT05lZzlvRDNfTUoyMEZERHJXbTV3aGl4bnd1eGN4Q0ZOIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
-      "title": "QA Tester",
-      "company": "Dotmatics",
-      "firstSeen": "2026-10-14"
-    },
-    {
-      "url": "https://remotegamejobs.com/jobs/mad-labs-roblox-game-producer-project-manager-contract-remote-remote-job",
-      "title": "Roblox Game Producer / Project Manager (Contract)",
-      "company": "Mad Labs",
-      "firstSeen": "2026-10-14"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChZaeFRlanBiNHRwWHQxWE1DbTlNUk93EiQwMWExM2EzNy1jZmMxLTcxYzYtODNkYy03OTIzNzAyNDY0MjEaUEFBR1ljTWU0R3Zma2N0OXFfODE4MndiMnhXX01TbzUtS0hhbnNaNExmZDc5RGk4djZMV2lzV2FXSl9WZF9NZk0wRUh2a25yWUtEN2M1dktfIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
-      "title": "Customer Support Specialist",
-      "company": "Signpost",
-      "firstSeen": "2026-10-14"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChY4cHdWaDFaeXM4TXNLZ0ZqeUhIWDVREiQwMWExM2EzNy1jZmMxLTcxYzctYTI4My1hN2M5YTgxZTg0OGIaUEFBRU9ST0Rnd1FyQWJIaE1KUXFheTBrUEs3Wm81T3Y1Q1pKT0dhMjlYay05Z19OUlB3R3I1a1NPVmppNTdpMDFydzlKOUxySTBScFlYR2wtIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
-      "title": "Customer Support Specialist",
-      "company": "Propelus",
-      "firstSeen": "2026-10-14"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp4BChZZTWJNbU1SYmxSNmttSTM5OGhKUVd3EiQwMWExM2EzNy05ZWZiLTdlM2MtOGQ5Yy1kOTY5NDBkMjZhOGUaWkFBSGI2SUtRb3JDWThWcERJZVBpZXpUMWZFWjVVNWhWdExYdm9fUFBFZnJvNU9pZlJzZnRJekJyenFOZzU5V1VfUTJWMzE4MUQxcUlKeDNyZG55dWZDOWtFQSDJrQUQARjJrQU%3D&tsid=100000502",
-      "title": "Coordinator Materials Management",
-      "company": "RWJBarnabas Health",
-      "firstSeen": "2026-10-14"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpwBChZtYTNRVmlXc1BBclBfNGp6Xy1USzlREiQwMWExM2EzNy05ZWZkLTc3MzUtODliYi02Nzg4MGVkZmQzYzYaWEFBSGdMdWxmVWd4V09OWDBqRkpxelREVHRBRUpoVG5zbURNaURXLTJUaEV3a2tfdW5QMEJMV1VVOW1qejBkT2hTMlNSRlVyZDIxNzdvQkdkck9oTWx1WUQgya0FEAEYya0F&tsid=100000502",
-      "title": "Jewelry Inventory & Merchandising Coordinator",
-      "company": "Paramount Gems",
-      "firstSeen": "2026-10-14"
-    },
-    {
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp8BChZ2LWpaRENYTGNaeTZhZ0JVUWJuYmJnEiQwMWExM2EzNy05ZWZkLTc3MzctYjUwZS1lMTY4MzA3MDYyODAaW0FBRzhTUkpVb2Nua2hGTkN6Ti1jMVZqYzlGTW1jT09pa3lHdUhGb1UyOGhTSnBld2xsRUt2Z0tpLVhtb1NOOTdZVVJvSTVpaGpKUUhONkdtVUNWLUo0VjNIMnMgya0FEAEYya0F&tsid=100000502",
-      "title": "Inventory Clerk",
-      "company": "On Target Staffing",
-      "firstSeen": "2026-10-14"
-    },
-    {
       "url": "https://www.keywordsstudios.com/en/careers/browse-careers/ASh-player-support-agent-for-video-gaming",
       "title": "Player Support Agent (Video Gaming)",
       "company": "Keywords Studios",
@@ -782,13 +656,13 @@
     },
     {
       "url": "https://to.indeed.com/aazprhpbtn7j",
-      "title": "Technical Project Coordinator \u2014 Software Development",
+      "title": "Technical Project Coordinator — Software Development",
       "company": "First Vulcan, Inc.",
       "firstSeen": "2026-10-30"
     },
     {
       "url": "https://to.indeed.com/aarppg894dqm",
-      "title": "Operations Coordinator \u2014 Nexus in Middlesex County",
+      "title": "Operations Coordinator — Nexus in Middlesex County",
       "company": "The Sports Facilities Companies",
       "firstSeen": "2026-10-30"
     },
@@ -921,7 +795,7 @@
     {
       "url": "https://to.indeed.com/aapnl98x4hd2",
       "title": "Retail Store Manager",
-      "company": "Lindt & Spr\u00fcngli",
+      "company": "Lindt & Sprüngli",
       "firstSeen": "2026-11-04"
     },
     {
@@ -932,7 +806,7 @@
     },
     {
       "url": "https://to.indeed.com/aafz7d6fsymv",
-      "title": "IT Support Technician \u2013 Remote & Field Support (NYC)",
+      "title": "IT Support Technician – Remote & Field Support (NYC)",
       "company": "Kinetx Co",
       "firstSeen": "2026-11-05"
     },
@@ -998,7 +872,7 @@
     },
     {
       "url": "https://to.indeed.com/aa7nrcy2hrk8",
-      "title": "IT Dispatcher (Remote \u2013 Pacific Time Zone Hours)",
+      "title": "IT Dispatcher (Remote – Pacific Time Zone Hours)",
       "company": "Xantrion",
       "firstSeen": "2026-11-09"
     },
@@ -1040,7 +914,7 @@
     },
     {
       "url": "https://to.indeed.com/aacv9l2w8mnn",
-      "title": "Project Coordinator \u2013 Multi-Family Lighting",
+      "title": "Project Coordinator – Multi-Family Lighting",
       "company": "LightStyles (Building Material Distributors)",
       "firstSeen": "2026-11-09"
     },
@@ -1197,7 +1071,7 @@
     {
       "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp8BChY0N2RRdWNUaFZ3bzlJTlh5MTNLdmZ3EiQwMWExY2ZjYi00ZmMxLTcyNDEtODhlYi05MTFmMmYyZjYxNDcaW0FBRk9ja3ZzVzdqUlI0TGlxNDRpTm84VnNRTzRyVmZfd0FDSHJQSUVJMi0ydm5WQjNUallocGxXNHRrOUR4WThSTXZtYW5HcTFNb0d2NERCbjU0ZkFrQlJJbUEgya0FEAEYya0F&tsid=100000502",
       "title": "Restaurant Manager",
-      "company": "La T\u00eate d'Or",
+      "company": "La Tête d'Or",
       "firstSeen": "2026-11-12"
     },
     {
@@ -1347,7 +1221,7 @@
     {
       "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp8BChZhX296U0R0OWVmZm5Xc0ZKMzVQdVVnEiQwMWExZTQ2NS1mN2RmLTc2NjAtOTc3Mi1kMmIyYTQ1MjBhNjIaW0FBR0tDR2dLc0ZMeExVcncyV25nOVc4ZFlpcVJfd2NSYVZDVEJYbFlTQXdlU1FSSlNvWDctSEpyU0p6MDFXNlFMQ0FXZ1FCTjlKZmc0TU1SeFYxVFBVQ1ljY1Egya0FEAEYya0F&tsid=100000502",
       "title": "Purchase Order Coordinator",
-      "company": "Enchant\u00e9 Accessories",
+      "company": "Enchanté Accessories",
       "firstSeen": "2026-11-16"
     },
     {
@@ -1970,7 +1844,7 @@
     },
     {
       "url": "https://to.indeed.com/aag7k7syhqgk",
-      "title": "IT desktop support, EUC support \u2013 Hands & Feet Support",
+      "title": "IT desktop support, EUC support – Hands & Feet Support",
       "company": "JOAN Technologies",
       "firstSeen": "2026-12-07"
     },
@@ -2117,6 +1991,30 @@
       "title": "Relocation Project Coordinator",
       "company": "JLL",
       "firstSeen": "2026-12-11"
+    },
+    {
+      "url": "https://to.indeed.com/aatccrdxcsq2",
+      "title": "Technical Analyst / Desktop Support",
+      "company": "Key Systems",
+      "firstSeen": "2026-12-14"
+    },
+    {
+      "url": "https://to.indeed.com/aa2cnqkxlnbn",
+      "title": "IT Help Desk Support / End User Support",
+      "company": "Cinter Networks",
+      "firstSeen": "2026-12-14"
+    },
+    {
+      "url": "https://to.indeed.com/aawnbq9qxjr2",
+      "title": "Inventory Specialist",
+      "company": "Fashionphile",
+      "firstSeen": "2026-12-14"
+    },
+    {
+      "url": "https://to.indeed.com/aag2fjhgh7ft",
+      "title": "Project Coordinator",
+      "company": "JLL",
+      "firstSeen": "2026-12-14"
     }
   ]
 }
