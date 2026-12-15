@@ -1,46 +1,37 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-15T12:35:22Z",
-  "lastRun": "2026-12-14T12:37:56Z",
-  "summary": "Found 4 new roles: 2 art, 2 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-14.md",
+  "state": "done",
+  "updated": "2026-12-15T12:37:44Z",
+  "lastRun": "2026-12-15T12:37:44Z",
+  "summary": "Found 3 new roles: 1 art, 2 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-15.md",
   "items": [
     {
-      "title": "Technical Analyst / Desktop Support",
-      "company": "Key Systems",
+      "title": "IT Support Specialist",
+      "company": "LifeMD",
       "location": "New York, NY",
-      "url": "https://to.indeed.com/aatccrdxcsq2",
+      "url": "https://to.indeed.com/aa9nhwsvxkvd",
       "source": "Indeed",
       "category": "art",
-      "note": "Help desk role in Manhattan: phone, walk-in and on-site support, ticket tracking, PC installs, knowledge base. $30/hr, 2 years preferred, no degree listed. Verified via Indeed details."
+      "note": "Tier 1/2 support at a telehealth tech company: Jira ticket queue, laptop setup, asset tracking, knowledge base. $56–60K, no degree listed; a stretch on macOS, MDM, and Google Workspace admin. Verified via Indeed details."
     },
     {
-      "title": "IT Help Desk Support / End User Support",
-      "company": "Cinter Networks",
-      "location": "New York, NY",
-      "url": "https://to.indeed.com/aa2cnqkxlnbn",
-      "source": "Indeed",
-      "category": "art",
-      "note": "On-site end-user support: Windows and Microsoft 365 troubleshooting, access requests, hardware, documentation. $28\u201334/hr, degree or equivalent experience. Verified via Indeed details."
-    },
-    {
-      "title": "Inventory Specialist",
-      "company": "Fashionphile",
-      "location": "New York, NY",
-      "url": "https://to.indeed.com/aawnbq9qxjr2",
+      "title": "Warehouse Shipping/Receiving Lead",
+      "company": "Continental Terminals",
+      "location": "Keasbey (Woodbridge Twp), NJ",
+      "url": "https://to.indeed.com/aagzc694lvjw",
       "source": "Indeed",
       "category": "ops",
-      "note": "Entry-level inventory control at a luxury resale company: cycle counts, order pulls, put-away. From $19/hr with benefits, no degree needed. Near Penn Station. Verified via Indeed details."
+      "note": "Lead over daily loading and receiving: driver check-in, load accuracy, WMS logging, discrepancy tracking. No degree, experience, or forklift cert listed. From $18/hr, weekdays. Verified via Indeed details."
     },
     {
-      "title": "Project Coordinator",
-      "company": "JLL",
-      "location": "New York, NY",
-      "url": "https://to.indeed.com/aag2fjhgh7ft",
+      "title": "Associate Coordinator, Edison Facilities",
+      "company": "MTF Biologics",
+      "location": "Edison, NJ",
+      "url": "https://to.indeed.com/aaxmdk4q9l9s",
       "source": "Indeed",
       "category": "ops",
-      "note": "Project team coordinator: status summaries, contracts, compliance audits, KPI tracking. $80\u201397K, degree or equivalent. A stretch: prefers construction and Oracle experience. Verified via Indeed details."
+      "note": "Facilities coordinator: vendor scheduling, invoices and POs, supply buying, maintenance logs. $28.50–30.50/hr, HS diploma or equivalent; a stretch on clean-room experience. Verified via Indeed details."
     }
   ]
 }
