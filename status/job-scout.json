@@ -1,37 +1,55 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-16T12:35:19Z",
-  "lastRun": "2026-12-15T12:37:44Z",
-  "summary": "Found 3 new roles: 1 art, 2 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-15.md",
+  "state": "done",
+  "updated": "2026-12-16T12:38:07Z",
+  "lastRun": "2026-12-16T12:38:07Z",
+  "summary": "Found 5 new roles: 1 art, 4 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-16.md",
   "items": [
     {
-      "title": "IT Support Specialist",
-      "company": "LifeMD",
+      "title": "Part Time IT Support Specialist",
+      "company": "Curtis + Ginsberg Architects",
       "location": "New York, NY",
-      "url": "https://to.indeed.com/aa9nhwsvxkvd",
+      "url": "https://to.indeed.com/aa7dhhw4ld9v",
       "source": "Indeed",
       "category": "art",
-      "note": "Tier 1/2 support at a telehealth tech company: Jira ticket queue, laptop setup, asset tracking, knowledge base. $56\u201360K, no degree listed; a stretch on macOS, MDM, and Google Workspace admin. Verified via Indeed details."
+      "note": "Office IT support at an architecture firm: troubleshooting, workstation setup, onboarding, vendor escalations. $25–30/hr, 20–25 hrs/week; HS diploma required, degree only preferred; asks 2+ years IT support. Verified via Indeed details."
     },
     {
-      "title": "Warehouse Shipping/Receiving Lead",
-      "company": "Continental Terminals",
-      "location": "Keasbey (Woodbridge Twp), NJ",
-      "url": "https://to.indeed.com/aagzc694lvjw",
-      "source": "Indeed",
-      "category": "ops",
-      "note": "Lead over daily loading and receiving: driver check-in, load accuracy, WMS logging, discrepancy tracking. No degree, experience, or forklift cert listed. From $18/hr, weekdays. Verified via Indeed details."
-    },
-    {
-      "title": "Associate Coordinator, Edison Facilities",
-      "company": "MTF Biologics",
+      "title": "Kitchen Supervisor — Nexus in Middlesex County",
+      "company": "The Sports Facilities Companies",
       "location": "Edison, NJ",
-      "url": "https://to.indeed.com/aaxmdk4q9l9s",
+      "url": "https://to.indeed.com/aafvjysckpky",
       "source": "Indeed",
       "category": "ops",
-      "note": "Facilities coordinator: vendor scheduling, invoices and POs, supply buying, maintenance logs. $28.50\u201330.50/hr, HS diploma or equivalent; a stretch on clean-room experience. Verified via Indeed details."
+      "note": "High-volume venue kitchen supervisor: inventory counts, supply ordering, scheduling and training. From $19/hr; no degree listed. Short train commute plus a short ride. Verified via Indeed details."
+    },
+    {
+      "title": "Operations Manager",
+      "company": "CVS Health",
+      "location": "Newark, NJ",
+      "url": "https://to.indeed.com/aam2zk7tnsyr",
+      "source": "Indeed",
+      "category": "ops",
+      "note": "Store management: crew supervision, inventory, staffing and training. $20.92–34.92/hr; HS diploma not required. Short train commute. Verified via Indeed details."
+    },
+    {
+      "title": "(EWR) Compliance Coordinator",
+      "company": "United Ground Express",
+      "location": "Newark Airport, NJ",
+      "url": "https://to.indeed.com/aajhshqxqvxd",
+      "source": "Indeed",
+      "category": "ops",
+      "note": "Airport ground-services compliance: safety audits, training tracking, instructor-led courses. $21.25/hr plus premium and flight perks; HS/GED or equivalent experience; needs driver's license and clearances. Verified via Indeed details."
+    },
+    {
+      "title": "Warehouse Coordinator (3rd shift)",
+      "company": "Arizona Beverages",
+      "location": "Keasbey (Woodbridge Twp), NJ",
+      "url": "https://to.indeed.com/aaqhrd7s96mx",
+      "source": "Indeed",
+      "category": "ops",
+      "note": "Overnight logistics coordinator: carrier scheduling, PO updates, receiving discrepancies. $20–25/hr; degree or equivalent; a stretch on 1 year logistics required. Verified via Indeed details."
     }
   ]
 }
