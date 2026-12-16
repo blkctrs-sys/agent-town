@@ -1,7 +1,7 @@
 {
   "agent": "job-scout",
-  "state": "done",
-  "updated": "2026-12-15T12:37:44Z",
+  "state": "working",
+  "updated": "2026-12-16T12:35:19Z",
   "lastRun": "2026-12-15T12:37:44Z",
   "summary": "Found 3 new roles: 1 art, 2 operations. 3 tailored resume drafts ready.",
   "report": "jobs/2026-12-15.md",
@@ -13,7 +13,7 @@
       "url": "https://to.indeed.com/aa9nhwsvxkvd",
       "source": "Indeed",
       "category": "art",
-      "note": "Tier 1/2 support at a telehealth tech company: Jira ticket queue, laptop setup, asset tracking, knowledge base. $56–60K, no degree listed; a stretch on macOS, MDM, and Google Workspace admin. Verified via Indeed details."
+      "note": "Tier 1/2 support at a telehealth tech company: Jira ticket queue, laptop setup, asset tracking, knowledge base. $56\u201360K, no degree listed; a stretch on macOS, MDM, and Google Workspace admin. Verified via Indeed details."
     },
     {
       "title": "Warehouse Shipping/Receiving Lead",
@@ -31,7 +31,7 @@
       "url": "https://to.indeed.com/aaxmdk4q9l9s",
       "source": "Indeed",
       "category": "ops",
-      "note": "Facilities coordinator: vendor scheduling, invoices and POs, supply buying, maintenance logs. $28.50–30.50/hr, HS diploma or equivalent; a stretch on clean-room experience. Verified via Indeed details."
+      "note": "Facilities coordinator: vendor scheduling, invoices and POs, supply buying, maintenance logs. $28.50\u201330.50/hr, HS diploma or equivalent; a stretch on clean-room experience. Verified via Indeed details."
     }
   ]
 }
