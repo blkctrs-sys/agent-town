@@ -1,55 +1,55 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-17T12:35:31Z",
-  "lastRun": "2026-12-16T12:38:07Z",
-  "summary": "Found 5 new roles: 1 art, 4 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-16.md",
+  "state": "done",
+  "updated": "2026-12-17T12:39:11Z",
+  "lastRun": "2026-12-17T12:39:11Z",
+  "summary": "Found 5 new roles: 3 art, 2 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-17.md",
   "items": [
     {
-      "title": "Part Time IT Support Specialist",
-      "company": "Curtis + Ginsberg Architects",
-      "location": "New York, NY",
-      "url": "https://to.indeed.com/aa7dhhw4ld9v",
+      "title": "IT Technician",
+      "company": "ACI/Herzog Joint Venture",
+      "location": "Jersey City, NJ",
+      "url": "https://to.indeed.com/aagzdg2zhdbt",
       "source": "Indeed",
       "category": "art",
-      "note": "Office IT support at an architecture firm: troubleshooting, workstation setup, onboarding, vendor escalations. $25–30/hr, 20–25 hrs/week; HS diploma required, degree only preferred; asks 2+ years IT support. Verified via Indeed details."
+      "note": "On-site IT support for a light-rail operator: tickets, device deployment, onboarding, IT asset inventory. $33.65–40.87/hr; HS diploma required; asks 2+ yrs help desk plus some server/network work and a driver's license. Verified via Indeed details."
     },
     {
-      "title": "Kitchen Supervisor — Nexus in Middlesex County",
-      "company": "The Sports Facilities Companies",
-      "location": "Edison, NJ",
-      "url": "https://to.indeed.com/aafvjysckpky",
-      "source": "Indeed",
-      "category": "ops",
-      "note": "High-volume venue kitchen supervisor: inventory counts, supply ordering, scheduling and training. From $19/hr; no degree listed. Short train commute plus a short ride. Verified via Indeed details."
+      "title": "Game Development Quality Assurance Tester",
+      "company": "Tripwire Interactive",
+      "location": "Remote (US)",
+      "url": "https://job-boards.greenhouse.io/tripwireinteractive/jobs/7739553002",
+      "source": "Greenhouse",
+      "category": "art",
+      "note": "Remote US QA tester at an established PC/console studio: reproducing and reporting game defects. Tagged junior in one listing; others ask 1–2 yrs QA. Unverified."
     },
     {
-      "title": "Operations Manager",
-      "company": "CVS Health",
+      "title": "IT Help Desk Technician",
+      "company": "KS Engineers, P.C.",
       "location": "Newark, NJ",
-      "url": "https://to.indeed.com/aam2zk7tnsyr",
-      "source": "Indeed",
-      "category": "ops",
-      "note": "Store management: crew supervision, inventory, staffing and training. $20.92–34.92/hr; HS diploma not required. Short train commute. Verified via Indeed details."
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731570",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Entry/junior help desk at an engineering firm with a cloud-first setup. From $52k with benefits; short train commute. Unverified."
     },
     {
-      "title": "(EWR) Compliance Coordinator",
-      "company": "United Ground Express",
-      "location": "Newark Airport, NJ",
-      "url": "https://to.indeed.com/aajhshqxqvxd",
+      "title": "Assistant Manager, Receiving",
+      "company": "The RealReal",
+      "location": "Perth Amboy, NJ",
+      "url": "https://to.indeed.com/aanc4khvgmpw",
       "source": "Indeed",
       "category": "ops",
-      "note": "Airport ground-services compliance: safety audits, training tracking, instructor-led courses. $21.25/hr plus premium and flight perks; HS/GED or equivalent experience; needs driver's license and clearances. Verified via Indeed details."
+      "note": "Leads a warehouse receiving floor: inventory control, vendor consignments, SOP audits, reporting, supervising handlers. $57–81k; 1+ yr management; no degree listed. Short train commute. Verified via Indeed details."
     },
     {
-      "title": "Warehouse Coordinator (3rd shift)",
-      "company": "Arizona Beverages",
-      "location": "Keasbey (Woodbridge Twp), NJ",
-      "url": "https://to.indeed.com/aaqhrd7s96mx",
+      "title": "Inventory/Procurement Specialist",
+      "company": "Christopher Ranch",
+      "location": "Edison, NJ",
+      "url": "https://to.indeed.com/aayl798nmmpm",
       "source": "Indeed",
       "category": "ops",
-      "note": "Overnight logistics coordinator: carrier scheduling, PO updates, receiving discrepancies. $20–25/hr; degree or equivalent; a stretch on 1 year logistics required. Verified via Indeed details."
+      "note": "Perishable produce inventory: replenishment orders, vendor purchasing, arrival QA, audits, rotation reports. $34–39/hr; no degree listed; asks 3 yrs inventory management. Verified via Indeed details."
     }
   ]
 }
