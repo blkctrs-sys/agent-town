@@ -1,55 +1,55 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-18T12:35:31Z",
-  "lastRun": "2026-12-17T12:39:11Z",
-  "summary": "Found 5 new roles: 3 art, 2 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-17.md",
+  "state": "done",
+  "updated": "2026-12-18T12:38:59Z",
+  "lastRun": "2026-12-18T12:38:59Z",
+  "summary": "Found 5 new roles: 1 art, 4 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-18.md",
   "items": [
     {
-      "title": "IT Technician",
-      "company": "ACI/Herzog Joint Venture",
-      "location": "Jersey City, NJ",
-      "url": "https://to.indeed.com/aagzdg2zhdbt",
-      "source": "Indeed",
-      "category": "art",
-      "note": "On-site IT support for a light-rail operator: tickets, device deployment, onboarding, IT asset inventory. $33.65\u201340.87/hr; HS diploma required; asks 2+ yrs help desk plus some server/network work and a driver's license. Verified via Indeed details."
-    },
-    {
-      "title": "Game Development Quality Assurance Tester",
-      "company": "Tripwire Interactive",
+      "title": "VR App QA Tester",
+      "company": "Texas Sports Academy",
       "location": "Remote (US)",
-      "url": "https://job-boards.greenhouse.io/tripwireinteractive/jobs/7739553002",
-      "source": "Greenhouse",
-      "category": "art",
-      "note": "Remote US QA tester at an established PC/console studio: reproducing and reporting game defects. Tagged junior in one listing; others ask 1\u20132 yrs QA. Unverified."
-    },
-    {
-      "title": "IT Help Desk Technician",
-      "company": "KS Engineers, P.C.",
-      "location": "Newark, NJ",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731570",
+      "url": "https://apply.workable.com/j/3844C61748",
       "source": "ZipRecruiter",
       "category": "art",
-      "note": "Entry/junior help desk at an engineering firm with a cloud-first setup. From $52k with benefits; short train commute. Unverified."
+      "note": "Entry-level contract QA for VR games: play builds on a headset, report bugs, confirm fixes. Fully remote, no degree listed. Unverified."
     },
     {
-      "title": "Assistant Manager, Receiving",
-      "company": "The RealReal",
-      "location": "Perth Amboy, NJ",
-      "url": "https://to.indeed.com/aanc4khvgmpw",
+      "title": "Assistant General Manager",
+      "company": "Ugly Dumpling",
+      "location": "Linden, NJ",
+      "url": "https://to.indeed.com/aa8wckv4trht",
       "source": "Indeed",
       "category": "ops",
-      "note": "Leads a warehouse receiving floor: inventory control, vendor consignments, SOP audits, reporting, supervising handlers. $57\u201381k; 1+ yr management; no degree listed. Short train commute. Verified via Indeed details."
+      "note": "Number two at a high-volume restaurant: staff training, labor and inventory control. $65–75k, no degree, short train commute. Verified via Indeed details."
     },
     {
-      "title": "Inventory/Procurement Specialist",
-      "company": "Christopher Ranch",
+      "title": "Inventory Specialist",
+      "company": "Walgreens",
+      "location": "Sayreville, NJ",
+      "url": "https://to.indeed.com/aacr8jtv7q9z",
+      "source": "Indeed",
+      "category": "ops",
+      "note": "Store inventory owner: receiving, counts, ordering, vendor claims. $18.50–23.50/hr, no degree, asks 1 yr retail. Verified via Indeed details."
+    },
+    {
+      "title": "Operations Supervisor - Mid Shift - Transportation",
+      "company": "Penske Logistics",
+      "location": "Jersey City, NJ",
+      "url": "https://to.indeed.com/aaydvc2w8wlc",
+      "source": "Indeed",
+      "category": "ops",
+      "note": "Supervises drivers and dock staff at a logistics site. $56–74k plus bonus, HS diploma required, degree only preferred. Verified via Indeed details."
+    },
+    {
+      "title": "Purchaser I",
+      "company": "KabaFusion",
       "location": "Edison, NJ",
-      "url": "https://to.indeed.com/aayl798nmmpm",
-      "source": "Indeed",
+      "url": "https://www.ziprecruiter.com/jobs-search?search=Purchaser+I+KabaFusion&location=Edison%2C+NJ",
+      "source": "ZipRecruiter",
       "category": "ops",
-      "note": "Perishable produce inventory: replenishment orders, vendor purchasing, arrival QA, audits, rotation reports. $34\u201339/hr; no degree listed; asks 3 yrs inventory management. Verified via Indeed details."
+      "note": "Entry-level purchasing at a home-infusion pharmacy, $56–64k, short train commute. Unverified."
     }
   ]
 }
