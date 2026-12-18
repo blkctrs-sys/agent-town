@@ -1,7 +1,7 @@
 {
   "agent": "job-scout",
-  "state": "done",
-  "updated": "2026-12-17T12:39:11Z",
+  "state": "working",
+  "updated": "2026-12-18T12:35:31Z",
   "lastRun": "2026-12-17T12:39:11Z",
   "summary": "Found 5 new roles: 3 art, 2 operations. 3 tailored resume drafts ready.",
   "report": "jobs/2026-12-17.md",
@@ -13,7 +13,7 @@
       "url": "https://to.indeed.com/aagzdg2zhdbt",
       "source": "Indeed",
       "category": "art",
-      "note": "On-site IT support for a light-rail operator: tickets, device deployment, onboarding, IT asset inventory. $33.65–40.87/hr; HS diploma required; asks 2+ yrs help desk plus some server/network work and a driver's license. Verified via Indeed details."
+      "note": "On-site IT support for a light-rail operator: tickets, device deployment, onboarding, IT asset inventory. $33.65\u201340.87/hr; HS diploma required; asks 2+ yrs help desk plus some server/network work and a driver's license. Verified via Indeed details."
     },
     {
       "title": "Game Development Quality Assurance Tester",
@@ -22,7 +22,7 @@
       "url": "https://job-boards.greenhouse.io/tripwireinteractive/jobs/7739553002",
       "source": "Greenhouse",
       "category": "art",
-      "note": "Remote US QA tester at an established PC/console studio: reproducing and reporting game defects. Tagged junior in one listing; others ask 1–2 yrs QA. Unverified."
+      "note": "Remote US QA tester at an established PC/console studio: reproducing and reporting game defects. Tagged junior in one listing; others ask 1\u20132 yrs QA. Unverified."
     },
     {
       "title": "IT Help Desk Technician",
@@ -40,7 +40,7 @@
       "url": "https://to.indeed.com/aanc4khvgmpw",
       "source": "Indeed",
       "category": "ops",
-      "note": "Leads a warehouse receiving floor: inventory control, vendor consignments, SOP audits, reporting, supervising handlers. $57–81k; 1+ yr management; no degree listed. Short train commute. Verified via Indeed details."
+      "note": "Leads a warehouse receiving floor: inventory control, vendor consignments, SOP audits, reporting, supervising handlers. $57\u201381k; 1+ yr management; no degree listed. Short train commute. Verified via Indeed details."
     },
     {
       "title": "Inventory/Procurement Specialist",
@@ -49,7 +49,7 @@
       "url": "https://to.indeed.com/aayl798nmmpm",
       "source": "Indeed",
       "category": "ops",
-      "note": "Perishable produce inventory: replenishment orders, vendor purchasing, arrival QA, audits, rotation reports. $34–39/hr; no degree listed; asks 3 yrs inventory management. Verified via Indeed details."
+      "note": "Perishable produce inventory: replenishment orders, vendor purchasing, arrival QA, audits, rotation reports. $34\u201339/hr; no degree listed; asks 3 yrs inventory management. Verified via Indeed details."
     }
   ]
 }
