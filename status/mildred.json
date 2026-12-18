@@ -1,26 +1,9 @@
 {
   "agent": "mildred",
-  "state": "done",
-  "updated": "2026-12-17T14:10:23Z",
+  "state": "working",
+  "updated": "2026-12-18T14:08:15Z",
   "lastRun": "2026-12-17T14:10:23Z",
-  "summary": "3 prep packs and today's drill. Let's run it back till it's clean.",
+  "summary": "Tuning up the board. Back in a minute.",
   "report": null,
-  "items": [
-    {
-      "title": "Prep pack",
-      "category": "prep"
-    },
-    {
-      "title": "Prep pack",
-      "category": "prep"
-    },
-    {
-      "title": "Prep pack",
-      "category": "prep"
-    },
-    {
-      "title": "Practice drill",
-      "category": "drill"
-    }
-  ]
+  "items": []
 }
