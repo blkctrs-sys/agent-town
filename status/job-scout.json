@@ -1,7 +1,7 @@
 {
   "agent": "job-scout",
-  "state": "done",
-  "updated": "2026-12-18T12:38:59Z",
+  "state": "working",
+  "updated": "2026-12-21T12:35:19Z",
   "lastRun": "2026-12-18T12:38:59Z",
   "summary": "Found 5 new roles: 1 art, 4 operations. 3 tailored resume drafts ready.",
   "report": "jobs/2026-12-18.md",
@@ -22,7 +22,7 @@
       "url": "https://to.indeed.com/aa8wckv4trht",
       "source": "Indeed",
       "category": "ops",
-      "note": "Number two at a high-volume restaurant: staff training, labor and inventory control. $65–75k, no degree, short train commute. Verified via Indeed details."
+      "note": "Number two at a high-volume restaurant: staff training, labor and inventory control. $65\u201375k, no degree, short train commute. Verified via Indeed details."
     },
     {
       "title": "Inventory Specialist",
@@ -31,7 +31,7 @@
       "url": "https://to.indeed.com/aacr8jtv7q9z",
       "source": "Indeed",
       "category": "ops",
-      "note": "Store inventory owner: receiving, counts, ordering, vendor claims. $18.50–23.50/hr, no degree, asks 1 yr retail. Verified via Indeed details."
+      "note": "Store inventory owner: receiving, counts, ordering, vendor claims. $18.50\u201323.50/hr, no degree, asks 1 yr retail. Verified via Indeed details."
     },
     {
       "title": "Operations Supervisor - Mid Shift - Transportation",
@@ -40,7 +40,7 @@
       "url": "https://to.indeed.com/aaydvc2w8wlc",
       "source": "Indeed",
       "category": "ops",
-      "note": "Supervises drivers and dock staff at a logistics site. $56–74k plus bonus, HS diploma required, degree only preferred. Verified via Indeed details."
+      "note": "Supervises drivers and dock staff at a logistics site. $56\u201374k plus bonus, HS diploma required, degree only preferred. Verified via Indeed details."
     },
     {
       "title": "Purchaser I",
@@ -49,7 +49,7 @@
       "url": "https://www.ziprecruiter.com/jobs-search?search=Purchaser+I+KabaFusion&location=Edison%2C+NJ",
       "source": "ZipRecruiter",
       "category": "ops",
-      "note": "Entry-level purchasing at a home-infusion pharmacy, $56–64k, short train commute. Unverified."
+      "note": "Entry-level purchasing at a home-infusion pharmacy, $56\u201364k, short train commute. Unverified."
     }
   ]
 }
