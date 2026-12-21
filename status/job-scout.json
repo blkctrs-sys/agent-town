@@ -1,55 +1,91 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-21T12:35:19Z",
-  "lastRun": "2026-12-18T12:38:59Z",
-  "summary": "Found 5 new roles: 1 art, 4 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-18.md",
+  "state": "done",
+  "updated": "2026-12-21T12:38:37Z",
+  "lastRun": "2026-12-21T12:38:37Z",
+  "summary": "Found 9 new roles: 5 art, 4 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-21.md",
   "items": [
     {
-      "title": "VR App QA Tester",
+      "title": "Associate Player Support Producer",
+      "company": "Onward Search",
+      "location": "Remote (US)",
+      "url": "https://www.onwardsearch.com/jobs/job/83079-associate-player-support-producer-los-angeles-california/",
+      "source": "Web search",
+      "category": "art",
+      "note": "Junior production role on a game company's player support team. Remote contract, $36–40/hr, degree or equivalent experience. Unverified."
+    },
+    {
+      "title": "VR Sports Game Tester",
       "company": "Texas Sports Academy",
       "location": "Remote (US)",
-      "url": "https://apply.workable.com/j/3844C61748",
+      "url": "https://apply.workable.com/j/EEC10DEB26",
       "source": "ZipRecruiter",
       "category": "art",
-      "note": "Entry-level contract QA for VR games: play builds on a headset, report bugs, confirm fixes. Fully remote, no degree listed. Unverified."
+      "note": "Hands-on VR game testing: play builds, file bugs, confirm fixes. Remote contract, no degree listed. Unverified."
     },
     {
-      "title": "Assistant General Manager",
-      "company": "Ugly Dumpling",
-      "location": "Linden, NJ",
-      "url": "https://to.indeed.com/aa8wckv4trht",
+      "title": "QA Tester (Contract)",
+      "company": "Mountaintop Studios",
+      "location": "Remote (US)",
+      "url": "https://jobs.lever.co/mountaintop/3130d5f9-18c8-40fb-a544-61f9461ba51a",
+      "source": "Career page",
+      "category": "art",
+      "note": "Contract QA at a remote-first indie studio building its first Unreal Engine game. $40–70k. Unverified."
+    },
+    {
+      "title": "Technical Support Representative",
+      "company": "Viasat",
+      "location": "Remote (US)",
+      "url": "https://careers.viasat.com/jobs/9422",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Entry-level remote tech support at a satellite internet company. Check the requisition is open to outside applicants. Unverified."
+    },
+    {
+      "title": "Remote IT Support (WFH Tech Advisor)",
+      "company": "theITSC",
+      "location": "Remote (US)",
+      "url": "https://www.ziprecruiter.com/jobs-search?search=Remote+IT+Support+WFH+Tech+Advisor+theITSC&location=United+States",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Full-time remote help desk role tagged entry/junior, $45–65k. Unverified."
+    },
+    {
+      "title": "Food Service Supervisor / Assistant Manager",
+      "company": "Greek Xpress",
+      "location": "Manhattan, NY",
+      "url": "https://to.indeed.com/aadysfzdrmjs",
       "source": "Indeed",
       "category": "ops",
-      "note": "Number two at a high-volume restaurant: staff training, labor and inventory control. $65\u201375k, no degree, short train commute. Verified via Indeed details."
+      "note": "Hands-on restaurant supervisor: scheduling, food orders, inventory needs. $1,000–1,200/week, no degree. Verified via Indeed details."
     },
     {
-      "title": "Inventory Specialist",
-      "company": "Walgreens",
-      "location": "Sayreville, NJ",
-      "url": "https://to.indeed.com/aacr8jtv7q9z",
-      "source": "Indeed",
-      "category": "ops",
-      "note": "Store inventory owner: receiving, counts, ordering, vendor claims. $18.50\u201323.50/hr, no degree, asks 1 yr retail. Verified via Indeed details."
-    },
-    {
-      "title": "Operations Supervisor - Mid Shift - Transportation",
-      "company": "Penske Logistics",
-      "location": "Jersey City, NJ",
-      "url": "https://to.indeed.com/aaydvc2w8wlc",
-      "source": "Indeed",
-      "category": "ops",
-      "note": "Supervises drivers and dock staff at a logistics site. $56\u201374k plus bonus, HS diploma required, degree only preferred. Verified via Indeed details."
-    },
-    {
-      "title": "Purchaser I",
-      "company": "KabaFusion",
-      "location": "Edison, NJ",
-      "url": "https://www.ziprecruiter.com/jobs-search?search=Purchaser+I+KabaFusion&location=Edison%2C+NJ",
+      "title": "Restaurant Manager - Bar & Front of House",
+      "company": "Tavern on George",
+      "location": "New Brunswick, NJ",
+      "url": "https://www.ziprecruiter.com/jobs-search?search=Restaurant+Manager+Bar+Front+of+House+Tavern+on+George&location=New+Brunswick%2C+NJ",
       "source": "ZipRecruiter",
       "category": "ops",
-      "note": "Entry-level purchasing at a home-infusion pharmacy, $56\u201364k, short train commute. Unverified."
+      "note": "Restaurant manager near the train station, $50–100k, bar and FOH focus. Unverified."
+    },
+    {
+      "title": "Restaurant Manager - up to $65k + Bonus",
+      "company": "Self Opportunity, Inc.",
+      "location": "Iselin, NJ",
+      "url": "https://www.ziprecruiter.com/jobs-search?search=Restaurant+Manager+Self+Opportunity&location=Iselin%2C+NJ",
+      "source": "ZipRecruiter",
+      "category": "ops",
+      "note": "Recruiter-listed restaurant manager role, $55–65k plus bonus, short train commute. Unverified."
+    },
+    {
+      "title": "Store Leader (Manager) Trainee",
+      "company": "7-Eleven",
+      "location": "Perth Amboy, NJ",
+      "url": "https://to.indeed.com/aakgzncdlmf6",
+      "source": "Indeed",
+      "category": "ops",
+      "note": "Manager-in-training path with staff training and stock control, no degree. Short train commute. Verified via Indeed details."
     }
   ]
 }
