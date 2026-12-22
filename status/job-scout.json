@@ -1,91 +1,91 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-22T12:35:38Z",
-  "lastRun": "2026-12-21T12:38:37Z",
-  "summary": "Found 9 new roles: 5 art, 4 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-21.md",
+  "state": "done",
+  "updated": "2026-12-22T12:38:54Z",
+  "lastRun": "2026-12-22T12:38:54Z",
+  "summary": "Found 9 new roles: 6 art, 3 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-22.md",
   "items": [
     {
-      "title": "Associate Player Support Producer",
-      "company": "Onward Search",
-      "location": "Remote (US)",
-      "url": "https://www.onwardsearch.com/jobs/job/83079-associate-player-support-producer-los-angeles-california/",
-      "source": "Web search",
+      "title": "Player Trust & Safety Specialist",
+      "company": "thatgamecompany",
+      "location": "Remote (US/Canada)",
+      "url": "https://jobs.ashbyhq.com/thatgamecompany/fe341616-bcd7-41da-a481-bf51474abe44",
+      "source": "ZipRecruiter / Ashby",
       "category": "art",
-      "note": "Junior production role on a game company's player support team. Remote contract, $36–40/hr, degree or equivalent experience. Unverified."
+      "note": "Player support role at a game studio, remote, $56.5–68.9k, listed 7 days ago. Unverified."
     },
     {
-      "title": "VR Sports Game Tester",
-      "company": "Texas Sports Academy",
+      "title": "Associate Producer (Remote)",
+      "company": "City State Entertainment",
       "location": "Remote (US)",
-      "url": "https://apply.workable.com/j/EEC10DEB26",
-      "source": "ZipRecruiter",
+      "url": "https://jobs.smartrecruiters.com/CityStateEntertainmentLLC/743999823833342-associate-producer",
+      "source": "SmartRecruiters",
       "category": "art",
-      "note": "Hands-on VR game testing: play builds, file bugs, confirm fixes. Remote contract, no degree listed. Unverified."
+      "note": "Entry-level production role at an independent game studio, full-time remote. Confirm it's open. Unverified."
     },
     {
-      "title": "QA Tester (Contract)",
-      "company": "Mountaintop Studios",
-      "location": "Remote (US)",
-      "url": "https://jobs.lever.co/mountaintop/3130d5f9-18c8-40fb-a544-61f9461ba51a",
-      "source": "Career page",
-      "category": "art",
-      "note": "Contract QA at a remote-first indie studio building its first Unreal Engine game. $40–70k. Unverified."
-    },
-    {
-      "title": "Technical Support Representative",
-      "company": "Viasat",
-      "location": "Remote (US)",
-      "url": "https://careers.viasat.com/jobs/9422",
-      "source": "ZipRecruiter",
-      "category": "art",
-      "note": "Entry-level remote tech support at a satellite internet company. Check the requisition is open to outside applicants. Unverified."
-    },
-    {
-      "title": "Remote IT Support (WFH Tech Advisor)",
-      "company": "theITSC",
-      "location": "Remote (US)",
-      "url": "https://www.ziprecruiter.com/jobs-search?search=Remote+IT+Support+WFH+Tech+Advisor+theITSC&location=United+States",
-      "source": "ZipRecruiter",
-      "category": "art",
-      "note": "Full-time remote help desk role tagged entry/junior, $45–65k. Unverified."
-    },
-    {
-      "title": "Food Service Supervisor / Assistant Manager",
-      "company": "Greek Xpress",
+      "title": "Help Desk Technician",
+      "company": "Institute for Community Living",
       "location": "Manhattan, NY",
-      "url": "https://to.indeed.com/aadysfzdrmjs",
+      "url": "https://www.ziprecruiter.com/jobs-search?search=Help+Desk+Technician+Institute+for+Community+Living&location=New+York%2C+NY",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Entry-level help desk, about $48k with benefits, listed 4 days ago. Short train commute. Unverified."
+    },
+    {
+      "title": "Support Specialist",
+      "company": "Plaid",
+      "location": "New York, NY (remote optional)",
+      "url": "https://jobs.ashbyhq.com/plaid/9d0ec2aa-bed2-4575-9e5d-27d9f36f81af",
+      "source": "ZipRecruiter / Ashby",
+      "category": "art",
+      "note": "Support role at a tech company, $77.8–110k, listed today. Unverified."
+    },
+    {
+      "title": "Junior 3D Artist (United States, Remote)",
+      "company": "Hyperhug",
+      "location": "Remote (US)",
+      "url": "https://www.remoterocketship.com/gb/company/hyperhug-io/jobs/junior-3d-artist-united-states-remote",
+      "source": "Game board search",
+      "category": "art",
+      "note": "Junior 3D art role at a games company, US remote. No date visible; check it's open. Unverified."
+    },
+    {
+      "title": "Help Desk Analyst (2 openings)",
+      "company": "Benton Partners",
+      "location": "Manhattan, NY",
+      "url": "https://www.ziprecruiter.com/jobs-search?search=Help+Desk+Analyst+Benton+Partners&location=New+York%2C+NY",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Two entry/junior help desk openings, $45–61.5k, listed 11 days ago. Short train commute. Unverified."
+    },
+    {
+      "title": "Procurement Coordinator",
+      "company": "IFC Solutions",
+      "location": "Linden, NJ",
+      "url": "https://to.indeed.com/aad4dhb9glpw",
       "source": "Indeed",
       "category": "ops",
-      "note": "Hands-on restaurant supervisor: scheduling, food orders, inventory needs. $1,000–1,200/week, no degree. Verified via Indeed details."
+      "note": "Purchase orders, vendor follow-up, and invoice matching at a food-ingredient maker. $24–25/hr, no degree, short train commute. Verified via Indeed details."
     },
     {
-      "title": "Restaurant Manager - Bar & Front of House",
-      "company": "Tavern on George",
-      "location": "New Brunswick, NJ",
-      "url": "https://www.ziprecruiter.com/jobs-search?search=Restaurant+Manager+Bar+Front+of+House+Tavern+on+George&location=New+Brunswick%2C+NJ",
-      "source": "ZipRecruiter",
-      "category": "ops",
-      "note": "Restaurant manager near the train station, $50–100k, bar and FOH focus. Unverified."
-    },
-    {
-      "title": "Restaurant Manager - up to $65k + Bonus",
-      "company": "Self Opportunity, Inc.",
-      "location": "Iselin, NJ",
-      "url": "https://www.ziprecruiter.com/jobs-search?search=Restaurant+Manager+Self+Opportunity&location=Iselin%2C+NJ",
-      "source": "ZipRecruiter",
-      "category": "ops",
-      "note": "Recruiter-listed restaurant manager role, $55–65k plus bonus, short train commute. Unverified."
-    },
-    {
-      "title": "Store Leader (Manager) Trainee",
-      "company": "7-Eleven",
-      "location": "Perth Amboy, NJ",
-      "url": "https://to.indeed.com/aakgzncdlmf6",
+      "title": "Parts Specialist - Heavy Equipment",
+      "company": "Modern Group",
+      "location": "Edison, NJ",
+      "url": "https://to.indeed.com/aa6flrpcw8vd",
       "source": "Indeed",
       "category": "ops",
-      "note": "Manager-in-training path with staff training and stock control, no degree. Short train commute. Verified via Indeed details."
+      "note": "Receiving, stocking, inventory counts, and parts ordering. $25–35/hr, no degree, short train commute. Verified via Indeed details."
+    },
+    {
+      "title": "Assistant Manager - Restaurant",
+      "company": "Komic Karma Entertainment",
+      "location": "Sayreville, NJ",
+      "url": "https://to.indeed.com/aap7l98dzq9n",
+      "source": "Indeed",
+      "category": "ops",
+      "note": "Restaurant/bar manager with scheduling, inventory, and purchasing. $53.4–64.4k; asks for 3 years of management. Verified via Indeed details."
     }
   ]
 }
