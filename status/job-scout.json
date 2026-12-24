@@ -1,64 +1,100 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-24T12:35:30Z",
-  "lastRun": "2026-12-23T12:38:51Z",
-  "summary": "Found 6 new roles: 3 art, 3 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-23.md",
+  "state": "done",
+  "updated": "2026-12-24T12:38:38Z",
+  "lastRun": "2026-12-24T12:38:38Z",
+  "summary": "Found 10 new roles: 7 art, 3 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-24.md",
   "items": [
     {
-      "title": "Service Support Desk Technician",
-      "company": "City of New York",
-      "location": "Manhattan, NY",
-      "url": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580586-service-support-desk-technician",
-      "source": "ZipRecruiter / SmartRecruiters",
+      "title": "Product Support Rep - Day Shift",
+      "company": "Adaptation",
+      "location": "Manhattan, NY (hybrid)",
+      "url": "https://to.indeed.com/aan4bgpb8b6q",
+      "source": "Indeed",
       "category": "art",
-      "note": "Entry/junior service desk role, $44\u201359k, listed 1 day ago, short train commute. Check residency rules. Unverified."
+      "note": "Ticket-based help desk support, $21.50/hr, posted yesterday, no degree. Hybrid after training; short train commute. Verified via Indeed details."
     },
     {
-      "title": "Product Support Representative",
-      "company": "Fieldguide",
+      "title": "Technical Support Expert",
+      "company": "GridPoint",
       "location": "Remote (US)",
-      "url": "https://jobs.ashbyhq.com/fieldguide/3f09ee48-d366-475d-9c23-968f7c6b4700",
-      "source": "ZipRecruiter / Ashby",
+      "url": "https://to.indeed.com/aadcttkrhvyt",
+      "source": "Indeed",
       "category": "art",
-      "note": "Remote product support at a software company, $52\u201375k, listed today. Unverified."
+      "note": "Fully remote troubleshooting and phone support at a smart-building tech company, $19/hr, high school diploma only. Verified via Indeed details."
     },
     {
-      "title": "Member Support Specialist",
-      "company": "One Medical",
-      "location": "Jersey City, NJ",
-      "url": "https://www.ziprecruiter.com/jobs-search?search=Member+Support+Specialist+One+Medical&location=Jersey+City%2C+NJ",
-      "source": "ZipRecruiter",
+      "title": "Technical Support Specialist",
+      "company": "Higher Logic",
+      "location": "Remote (US)",
+      "url": "https://job-boards.greenhouse.io/higherlogic/jobs/8210964003",
+      "source": "ZipRecruiter / Greenhouse",
       "category": "art",
-      "note": "Support role at a tech-driven care company, ~$45.5k with benefits, listed 2 days ago, train plus PATH. Unverified."
+      "note": "Remote SaaS support role tagged junior, $42\u201363.5k, listed 2 days ago. May want ~2 years of support experience. Unverified."
     },
     {
-      "title": "Inventory Control Specialist",
-      "company": "Glanbia",
-      "location": "Linden, NJ",
-      "url": "https://careers.glanbia.com/job/Linden-Inventory-Control-Specialist-NJ-07036/1468418333/",
+      "title": "Development QA II",
+      "company": "Crystal Dynamics",
+      "location": "Remote (US)",
+      "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4765933005",
+      "source": "ZipRecruiter / Greenhouse",
+      "category": "art",
+      "note": "Game QA at a large studio using Jira, Perforce, and TestRail, $50\u201364k. Level-II role; confirm remote eligibility. Unverified."
+    },
+    {
+      "title": "Level1 Technical Support Specialist (90-day contract)",
+      "company": "Netfor",
+      "location": "Remote (US)",
+      "url": "https://to.indeed.com/aaqnmqd8k7b6",
+      "source": "Indeed",
+      "category": "art",
+      "note": "Remote first-line service desk (phone, chat, tickets), $18\u201320/hr, degree or equivalent experience. Wants AD/M365 knowledge, so a stretch. Verified via Indeed details."
+    },
+    {
+      "title": "Customer Support Specialist",
+      "company": "Pinpoint",
+      "location": "Remote (US)",
+      "url": "https://workwithus.pinpointhq.com/en/postings/72a4d698-b0dc-4976-ab4a-ba1e0e63db2e",
+      "source": "ZipRecruiter / employer site",
+      "category": "art",
+      "note": "Entry/junior support at a recruiting-software company, $33.5\u201345k with benefits. Unverified."
+    },
+    {
+      "title": "Help Desk Agent",
+      "company": "Universal Technologies",
+      "location": "Remote (US)",
+      "url": "https://apply.clearcompany.com/univstech?jobId=93a8550f-b851-e0a5-7778-ea376fef1613",
+      "source": "ZipRecruiter / employer site",
+      "category": "art",
+      "note": "Full-time remote help desk role tagged entry/junior, $35\u201344.5k with benefits, listed yesterday. Unverified."
+    },
+    {
+      "title": "QSR Assistant Manager - Newark Liberty International Airport",
+      "company": "Master Concessionair",
+      "location": "Newark, NJ",
+      "url": "https://mcaairports.applytojob.com/apply/fN7teYAkcE/QSR-Assistant-Manager-Newark-Liberty-International-Airport",
       "source": "ZipRecruiter / employer site",
       "category": "ops",
-      "note": "Inventory control at a nutrition-products maker, $50\u201360k, listed 1 day ago, short train commute. Unverified."
+      "note": "Quick-service restaurant assistant manager, $60\u201365k with benefits, short train commute. May need a food handler manager certificate. Unverified."
     },
     {
-      "title": "Facilities Maintenance - Parts Coordinator II",
-      "company": "B&H Photo",
-      "location": "Manhattan, NY",
-      "url": "https://jobs.dayforcehcm.com/en-US/bav/CANDIDATEPORTAL/jobs/12114",
-      "source": "ZipRecruiter / employer site",
+      "title": "Manager Trainee - Sunoco Store #7013",
+      "company": "Sunoco",
+      "location": "Woodbridge, NJ",
+      "url": "https://to.indeed.com/aacnsr4qx446",
+      "source": "Indeed",
       "category": "ops",
-      "note": "Ordering and stocking maintenance parts, $40\u201366k, listed 8 days ago, short train commute. Unverified."
+      "note": "Paid manager-training path, $58\u201367k, 1 year retail management or relevant experience, no degree. Short train commute. Verified via Indeed details."
     },
     {
-      "title": "Coordinator Materials Mgmt",
-      "company": "RWJBarnabas Health",
-      "location": "New Brunswick, NJ",
-      "url": "https://www.jobtarget.com/jobs/jt-rj7x0m2amz/coordinator-materials-mgmt-new-brunswick-new-jersey",
-      "source": "Web search",
+      "title": "Exceptions Specialist",
+      "company": "The RealReal",
+      "location": "Perth Amboy, NJ",
+      "url": "https://to.indeed.com/aasfkcz6bnsc",
+      "source": "Indeed",
       "category": "ops",
-      "note": "Hospital purchasing/materials coordinator, $22.20\u201325.88/hr, short train commute. No date shown. Unverified."
+      "note": "Inventory investigations plus Zendesk tickets at an e-commerce warehouse, $18/hr, diploma only. Short train commute. Verified via Indeed details."
     }
   ]
 }
