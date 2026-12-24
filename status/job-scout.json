@@ -1,7 +1,7 @@
 {
   "agent": "job-scout",
-  "state": "done",
-  "updated": "2026-12-23T12:38:51Z",
+  "state": "working",
+  "updated": "2026-12-24T12:35:30Z",
   "lastRun": "2026-12-23T12:38:51Z",
   "summary": "Found 6 new roles: 3 art, 3 operations. 3 tailored resume drafts ready.",
   "report": "jobs/2026-12-23.md",
@@ -13,7 +13,7 @@
       "url": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580586-service-support-desk-technician",
       "source": "ZipRecruiter / SmartRecruiters",
       "category": "art",
-      "note": "Entry/junior service desk role, $44–59k, listed 1 day ago, short train commute. Check residency rules. Unverified."
+      "note": "Entry/junior service desk role, $44\u201359k, listed 1 day ago, short train commute. Check residency rules. Unverified."
     },
     {
       "title": "Product Support Representative",
@@ -22,7 +22,7 @@
       "url": "https://jobs.ashbyhq.com/fieldguide/3f09ee48-d366-475d-9c23-968f7c6b4700",
       "source": "ZipRecruiter / Ashby",
       "category": "art",
-      "note": "Remote product support at a software company, $52–75k, listed today. Unverified."
+      "note": "Remote product support at a software company, $52\u201375k, listed today. Unverified."
     },
     {
       "title": "Member Support Specialist",
@@ -40,7 +40,7 @@
       "url": "https://careers.glanbia.com/job/Linden-Inventory-Control-Specialist-NJ-07036/1468418333/",
       "source": "ZipRecruiter / employer site",
       "category": "ops",
-      "note": "Inventory control at a nutrition-products maker, $50–60k, listed 1 day ago, short train commute. Unverified."
+      "note": "Inventory control at a nutrition-products maker, $50\u201360k, listed 1 day ago, short train commute. Unverified."
     },
     {
       "title": "Facilities Maintenance - Parts Coordinator II",
@@ -49,7 +49,7 @@
       "url": "https://jobs.dayforcehcm.com/en-US/bav/CANDIDATEPORTAL/jobs/12114",
       "source": "ZipRecruiter / employer site",
       "category": "ops",
-      "note": "Ordering and stocking maintenance parts, $40–66k, listed 8 days ago, short train commute. Unverified."
+      "note": "Ordering and stocking maintenance parts, $40\u201366k, listed 8 days ago, short train commute. Unverified."
     },
     {
       "title": "Coordinator Materials Mgmt",
@@ -58,7 +58,7 @@
       "url": "https://www.jobtarget.com/jobs/jt-rj7x0m2amz/coordinator-materials-mgmt-new-brunswick-new-jersey",
       "source": "Web search",
       "category": "ops",
-      "note": "Hospital purchasing/materials coordinator, $22.20–25.88/hr, short train commute. No date shown. Unverified."
+      "note": "Hospital purchasing/materials coordinator, $22.20\u201325.88/hr, short train commute. No date shown. Unverified."
     }
   ]
 }
