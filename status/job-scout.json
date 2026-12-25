@@ -1,100 +1,127 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-25T12:35:22Z",
-  "lastRun": "2026-12-24T12:38:38Z",
-  "summary": "Found 10 new roles: 7 art, 3 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-24.md",
+  "state": "done",
+  "updated": "2026-12-25T12:39:23Z",
+  "lastRun": "2026-12-25T12:39:23Z",
+  "summary": "Found 13 new roles: 8 art, 5 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-25.md",
   "items": [
     {
-      "title": "Product Support Rep - Day Shift",
-      "company": "Adaptation",
-      "location": "Manhattan, NY (hybrid)",
-      "url": "https://to.indeed.com/aan4bgpb8b6q",
-      "source": "Indeed",
-      "category": "art",
-      "note": "Ticket-based help desk support, $21.50/hr, posted yesterday, no degree. Hybrid after training; short train commute. Verified via Indeed details."
-    },
-    {
-      "title": "Technical Support Expert",
-      "company": "GridPoint",
+      "title": "Project Coordinator | AI Data Project | Remote",
+      "company": "Summa Linguae Technologies",
       "location": "Remote (US)",
-      "url": "https://to.indeed.com/aadcttkrhvyt",
-      "source": "Indeed",
+      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChZqYjFPYjVleVBWNUExNFRiWFJJMVRBEiQwMWEyYWQzMy04Yzc2LTdkZWUtYjczMy0yZGE1NDMzNzc0ZjMaUEFBRWg0QXRWOUJZdkw4NDhRcEl1dnh5LS1hNlEwWmJCZzdueG5FN0p3RG1xYUticUpTUWtmT2ZpNnBCMWwxendzWHl6VWx6eTN4eGUxTmVLIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
+      "source": "ZipRecruiter",
       "category": "art",
-      "note": "Fully remote troubleshooting and phone support at a smart-building tech company, $19/hr, high school diploma only. Verified via Indeed details."
+      "note": "Junior project coordinator role at a language/AI data tech company, fully remote, posted 3 days ago. Unverified."
     },
     {
-      "title": "Technical Support Specialist",
-      "company": "Higher Logic",
+      "title": "Help Desk Technician (IT514402)",
+      "company": "ICL",
+      "location": "Manhattan, NY",
+      "url": "https://recruiting.ultipro.com/INS1020ICLI/JobBoard/e9acfd27-fb5e-441c-8e5d-9f6746da7afc/OpportunityDetail?opportunityId=16fb9e76-2041-46ce-bd2b-7044264b8a97",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Entry/junior help desk role (~$48k) in Manhattan, short train commute, posted a week ago. Unverified."
+    },
+    {
+      "title": "Player Support Specialist",
+      "company": "Volka Games",
       "location": "Remote (US)",
-      "url": "https://job-boards.greenhouse.io/higherlogic/jobs/8210964003",
-      "source": "ZipRecruiter / Greenhouse",
+      "url": "https://builtin.com/job/player-support-specialist/8982949",
+      "source": "LinkedIn/web search (Built In)",
       "category": "art",
-      "note": "Remote SaaS support role tagged junior, $42\u201363.5k, listed 2 days ago. May want ~2 years of support experience. Unverified."
+      "note": "Junior player support at a game studio, remote in the US (independent contractor); also helps test game updates with QA. Posting date not visible. Unverified."
     },
     {
-      "title": "Development QA II",
-      "company": "Crystal Dynamics",
+      "title": "QA Tester",
+      "company": "Brookhaven",
       "location": "Remote (US)",
-      "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4765933005",
-      "source": "ZipRecruiter / Greenhouse",
+      "url": "https://builtin.com/job/qa-tester/8554359",
+      "source": "Career pages (web search)",
       "category": "art",
-      "note": "Game QA at a large studio using Jira, Perforce, and TestRail, $50\u201364k. Level-II role; confirm remote eligibility. Unverified."
+      "note": "Entry-level game QA testing across mobile, PC and console for a live game, remote. Posting date not visible. Unverified."
     },
     {
-      "title": "Level1 Technical Support Specialist (90-day contract)",
-      "company": "Netfor",
+      "title": "Technical Support Analyst - Lower Manhattan",
+      "company": "Apex Systems",
+      "location": "Manhattan, NY",
+      "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp8BChYzYWdzbzNQLUxMWFNqNVpFUGNzZlRBEiQwMWEyYWQzMy04NmE2LTc0ZTEtOTkyOC0xNWViZTY1OWNmOGYaW0FBSE5scVpYM3Zqc3owSTVQdDBqdzIwX1RubHdaemtZLTdwMER3NDZ1TW1fRkVkaFdLX0ZzWjl3c1A5ODRQTEcwd0Q1X0xieWZTTFB1MjRXMllhVDUwdmVPc2sgya0FEAIYya0FImpodHRwczovL2NsaWNrLmFwcGNhc3QuaW8vdC9GOFpObWF0QUpsU3BQYWxNaTZvNUNoYTVZS0RuT3I4UzZ5RHlWX1RLN1lOaHpsYWMwTlNsVlBLT1VBSUZGUm02P2NpZD1bY2xpY2tfaWRd&tsid=100000502",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Junior-level technical support analyst at a tech staffing firm ($49.5k-$71.5k), on-site downtown, reachable by train + PATH, posted 4 days ago. Unverified."
+    },
+    {
+      "title": "IT Support Specialist",
+      "company": "BlupaceUS LLC",
+      "location": "Manhattan, NY",
+      "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp8BChZEUkU0X1g5NEF4SXdMazAyQXZHYjlREiQwMWEyYWQzMy04NmE2LTc0ZTgtODIyNC01OWRhM2FlOWQxYjEaW0FBRXRQNFM1TTNfZ25OeWhFZzRzenA2dkJTaW84WGpESk5NdDNzXzhXQzNtS3o0Z0pLS1RtYkJGbjhZOGVvd0Z6Y3VMY05vaFFMbEc2RW1zbnBwZjZ2bnhQOWMgya0FEAEYya0F&tsid=100000502",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Junior IT support contract role ($48k-$52k) in Manhattan, short train commute, posted yesterday. Unverified."
+    },
+    {
+      "title": "Project Coordinator, Event Production",
+      "company": "Tait",
+      "location": "Manhattan, NY",
+      "url": "https://careers.taittowers.com/en/jobs/18603302-project-coordinator-event-production",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Coordinator role at a live-entertainment technology company ($68k-$75k), scheduling and tracking production work; on-site in Manhattan, posted yesterday. Unverified."
+    },
+    {
+      "title": "Project Coordinator",
+      "company": "Cerner Technologies",
       "location": "Remote (US)",
-      "url": "https://to.indeed.com/aaqnmqd8k7b6",
-      "source": "Indeed",
+      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChYtZlRaNVFZRlg5WU5iRkhtanZ1SkRBEiQwMWEyYWQzMy04Yzc2LTdkZTQtODFkMi1mNWRhYmU0MDVkZDYaUEFBR2hlaklTOE0xWlhnUUN5ODFCVlJxQVVDRDJ2aVRSVzAzS2lOSV9FVkZjSEFITDFGcVJzR0FNWXB5eTV2OGFyd19GRWNsOXVqY0lMeXBWIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
+      "source": "ZipRecruiter",
       "category": "art",
-      "note": "Remote first-line service desk (phone, chat, tickets), $18\u201320/hr, degree or equivalent experience. Wants AD/M365 knowledge, so a stretch. Verified via Indeed details."
+      "note": "Junior remote project coordinator contract at a health-tech company, posted yesterday. Unverified."
     },
     {
-      "title": "Customer Support Specialist",
-      "company": "Pinpoint",
-      "location": "Remote (US)",
-      "url": "https://workwithus.pinpointhq.com/en/postings/72a4d698-b0dc-4976-ab4a-ba1e0e63db2e",
-      "source": "ZipRecruiter / employer site",
-      "category": "art",
-      "note": "Entry/junior support at a recruiting-software company, $33.5\u201345k with benefits. Unverified."
-    },
-    {
-      "title": "Help Desk Agent",
-      "company": "Universal Technologies",
-      "location": "Remote (US)",
-      "url": "https://apply.clearcompany.com/univstech?jobId=93a8550f-b851-e0a5-7778-ea376fef1613",
-      "source": "ZipRecruiter / employer site",
-      "category": "art",
-      "note": "Full-time remote help desk role tagged entry/junior, $35\u201344.5k with benefits, listed yesterday. Unverified."
-    },
-    {
-      "title": "QSR Assistant Manager - Newark Liberty International Airport",
-      "company": "Master Concessionair",
-      "location": "Newark, NJ",
-      "url": "https://mcaairports.applytojob.com/apply/fN7teYAkcE/QSR-Assistant-Manager-Newark-Liberty-International-Airport",
-      "source": "ZipRecruiter / employer site",
+      "title": "Operations Supervisor | OWO",
+      "company": "ASM Global",
+      "location": "Manhattan, NY",
+      "url": "https://asmglobal.wd1.myworkdayjobs.com/careers/job/Operations-Supervisor---OWO_R100127136/apply",
+      "source": "ZipRecruiter",
       "category": "ops",
-      "note": "Quick-service restaurant assistant manager, $60\u201365k with benefits, short train commute. May need a food handler manager certificate. Unverified."
+      "note": "Supervisor role at a high-traffic NYC attraction ($54k+), staffing and guest operations; reachable by train + PATH, posted 2 days ago. Unverified."
     },
     {
-      "title": "Manager Trainee - Sunoco Store #7013",
-      "company": "Sunoco",
+      "title": "Target Sales Operations Coordinator",
+      "company": "Jem Accessories",
       "location": "Woodbridge, NJ",
-      "url": "https://to.indeed.com/aacnsr4qx446",
+      "url": "https://to.indeed.com/aawwmhnznlsp",
       "source": "Indeed",
       "category": "ops",
-      "note": "Paid manager-training path, $58\u201367k, 1 year retail management or relevant experience, no degree. Short train commute. Verified via Indeed details."
+      "note": "PO tracking, factory and vendor follow-up, and sample coordination ($58k+), no degree listed, short train commute; asks for 2+ years in order management or supply chain coordination. Verified via Indeed details."
     },
     {
-      "title": "Exceptions Specialist",
-      "company": "The RealReal",
-      "location": "Perth Amboy, NJ",
-      "url": "https://to.indeed.com/aasfkcz6bnsc",
-      "source": "Indeed",
+      "title": "Inventory Coordinator, PT Temp",
+      "company": "In Common With",
+      "location": "Manhattan, NY",
+      "url": "https://job-boards.greenhouse.io/incommonwith/jobs/4272533009",
+      "source": "ZipRecruiter",
       "category": "ops",
-      "note": "Inventory investigations plus Zendesk tickets at an e-commerce warehouse, $18/hr, diploma only. Short train commute. Verified via Indeed details."
+      "note": "Temporary inventory coordinator role at a design/lighting brand, short train commute, posted 10 days ago. Unverified."
+    },
+    {
+      "title": "Supervisor - Operations",
+      "company": "SKIMS",
+      "location": "Manhattan, NY",
+      "url": "https://skims.pinpointhq.com/en/postings/55b755c6-f178-47a4-a23e-16bb583de9c1",
+      "source": "ZipRecruiter",
+      "category": "ops",
+      "note": "Store operations supervisor ($60k+) covering stock and team supervision, short train commute, posted 10 days ago. Unverified."
+    },
+    {
+      "title": "Supervisor, Freight Operations - Newark, NJ",
+      "company": "XPO",
+      "location": "Newark, NJ",
+      "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp8BChZpdTVIWXItYjlPM1ZvVnUzS0VNbkZREiQwMWEyYWQzMy1iMzU1LTc5Y2MtYTY2Ni02YWU2ZTlhMGUyMTYaW0FBR1hySWg0ZDUzb0wwRzdqc3pLN291d2RFLWxaV1FDejNHb1FGZGluQU5xalFFc0F4djl2aE9CajZTeHJKdy0yc3FmcWV3WXo4c3RnOTJrXzlZVnlWT0FPU00gya0FEAIYya0FImpodHRwczovL2NsaWNrLmFwcGNhc3QuaW8vdC9PYnhyLUxab1ZUeG8yMDNpQUxsQU94WE5hZ0t3V1Q5OE5FNG1UX2pQekJMc3NfRVVQRzc5a0xMbFBXeXV5VThnP2NpZD1bY2xpY2tfaWRd&tsid=100000502",
+      "source": "ZipRecruiter",
+      "category": "ops",
+      "note": "Freight operations supervisor ($68k-$85k) leading dock teams, short train commute, posted 11 days ago. Unverified."
     }
   ]
 }
