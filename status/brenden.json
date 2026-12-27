@@ -1,9 +1,30 @@
 {
   "agent": "brenden",
-  "state": "working",
-  "updated": "2026-12-27T12:10:00Z",
-  "lastRun": "2026-12-20T12:10:00Z",
-  "summary": "Working on the Sunday content desk.",
+  "state": "done",
+  "updated": "2026-12-27T12:20:00Z",
+  "lastRun": "2026-12-27T12:20:00Z",
+  "summary": "Content desk done: 5 posts drafted, no newsletter this week.",
   "report": null,
-  "items": []
+  "items": [
+    {
+      "title": "Post draft",
+      "category": "post"
+    },
+    {
+      "title": "Post draft",
+      "category": "post"
+    },
+    {
+      "title": "Post draft",
+      "category": "post"
+    },
+    {
+      "title": "Poll draft",
+      "category": "post"
+    },
+    {
+      "title": "Post draft",
+      "category": "post"
+    }
+  ]
 }
