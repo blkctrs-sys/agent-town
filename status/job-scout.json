@@ -1,136 +1,118 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-29T12:35:24Z",
-  "lastRun": "2026-12-28T12:39:59Z",
-  "summary": "Found 14 new roles: 10 art, 4 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-28.md",
+  "state": "done",
+  "updated": "2026-12-29T12:39:43Z",
+  "lastRun": "2026-12-29T12:39:43Z",
+  "summary": "Found 12 new roles: 6 art, 6 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-29.md",
   "items": [
     {
-      "title": "IT Support Technician",
-      "company": "PBNJ Consulting Inc.",
+      "title": "Producer, RPG & Consumer Products",
+      "company": "WizKids (ExKaliber / Ad Populum)",
+      "location": "Remote (US) or hybrid, NJ",
+      "url": "https://to.indeed.com/aaxxkr4gt676",
+      "source": "Indeed",
+      "category": "art",
+      "note": "Producer role at a tabletop game and miniatures publisher ($50k-$58k), guiding RPG products from design through production; degree or equivalent experience, fully remote or hybrid at the NJ office, posted Dec 22. Verified via Indeed details."
+    },
+    {
+      "title": "Assistant Website Project Coordinator",
+      "company": "Tree Ring Digital",
+      "location": "Remote (US)",
+      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChZlTERfNVJHVHZLTG0yQjktZDFid0ZnEiQwMWEyYzFjZC0xOGUxLTdmMTktOGVmYi1hZmJkNTVjY2E3ZDgaUEFBRVhzOG0yazdRY29EenFqRWhZaG1QR21uOXpLV3hrX2U0dDZhRElGMVRxbU4yd2ZJaTBoeVBjTWJ3bFoyMUtuNENVd3FHQlBPamNzVkxmIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Entry-level project coordination at a web and digital agency ($48k-$60k), fully remote, posted yesterday. Unverified."
+    },
+    {
+      "title": "Geospecific 3D Modeler",
+      "company": "Shield",
+      "location": "Remote (US)",
+      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChY3RlJLWjN6UWVEU0syM1BsU0NvZU1REiQwMWEyYzFjYy1mNjk2LTdmMmUtYWRjZi02YTJkZDY2NWMxNzYaUEFBRlBocGV1RVpKNEFXNVYyUGFBMklyLUQtQTV2UHRHN2stWWM2YjR6WFV0VkY3V01nNHJWajc1cXEwVjdsNzBzMV9USUI3bHY4QXJrSmJoIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Junior-tagged 3D modeling role building real-world terrain and environments at a tech company ($70k-$90k), fully remote, posted 13 days ago; may want GIS or simulation experience. Unverified."
+    },
+    {
+      "title": "Customer Support Specialist II",
+      "company": "True Link Financial",
+      "location": "Remote (US)",
+      "url": "https://jobs.ashbyhq.com/truelinkfinancial/7fca8ddc-242d-437f-bbf2-270260d9bfac",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Remote customer support at a fintech company ($38.5k-$55k), junior-tagged, posted 10 days ago. Unverified."
+    },
+    {
+      "title": "Remote - Technical Support Representative",
+      "company": "Teleperformance",
+      "location": "Remote (US)",
+      "url": "https://onetp.wd1.myworkdayjobs.com/Teleperformance/job/Remote---Technical-Support-Representative_REQ-2026-69966",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Entry-level remote technical support with paid training ($37k-$51k), posted yesterday. Unverified."
+    },
+    {
+      "title": "Customer Support Specialist",
+      "company": "Cordance",
+      "location": "Remote (US)",
+      "url": "https://job-boards.greenhouse.io/cordance/jobs/5513751008",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Junior customer support role at a software and services company ($36k-$48.5k), remote optional, posted 12 days ago; check which states are eligible. Unverified."
+    },
+    {
+      "title": "Inventory Control Clerk SY 2026-27",
+      "company": "Newark Board of Education",
+      "location": "Newark, NJ",
+      "url": "https://www.applitrack.com/npsnj/onlineapp/default.aspx?all=1&AppliTrackJobId=2888&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1",
+      "source": "ZipRecruiter",
+      "category": "ops",
+      "note": "Inventory control role for a large school district ($55.8k-$59.6k), short train commute, posted 13 days ago; public-sector posting, so check any residency or civil-service rules. Unverified."
+    },
+    {
+      "title": "Purchase Manager",
+      "company": "Great Performances",
+      "location": "New York, NY",
+      "url": "https://www.ziprecruiter.com/job-redirect?match_token=Cp8BChZKV1BwcFhHMGtYNFJGeWU3TExoZlFBEiQwMWEyYzFjZC00YzNkLTdjNmYtOGEzOC1hMTE4MWY4YmMyZTUaW0FBRWFmeWJpWERtWXdBVUlyT0xFamI5U0FfMktFVGZjODFvLUhYSUlobDNBRm1FQU1zYy1PREo3YzNSR3pNVjh4TGl2dTk1b0Q2dURsNVBXZVNXWHYtbWEtbVUgya0FEAEYya0F&tsid=100000502",
+      "source": "ZipRecruiter",
+      "category": "ops",
+      "note": "Food and beverage purchasing for a large catering company ($82k-$88k), posted 6 days ago; confirm the work site is reachable by train. Unverified."
+    },
+    {
+      "title": "Purchasing Coordinator",
+      "company": "Beginning with Children Education Network",
+      "location": "New York, NY",
+      "url": "https://apply.appone.com/job/6b31412f2935691bc9905852",
+      "source": "ZipRecruiter",
+      "category": "ops",
+      "note": "Purchasing coordination for a school network ($75k-$80k), posted 2 days ago. Unverified."
+    },
+    {
+      "title": "Assistant General Manager",
+      "company": "SPIN NY 23",
       "location": "Manhattan, NY",
-      "url": "https://to.indeed.com/aaz4wbymw4gh",
-      "source": "Indeed",
-      "category": "art",
-      "note": "Hands-on desktop, device and A/V support with mentorship from a senior IT team ($55k-$60k); asks for 2 years of IT support, no degree required (associate preferred), reachable by train + PATH. Verified via Indeed details."
-    },
-    {
-      "title": "Administrative Assistant / Project Coordinator \u2013 Business Development",
-      "company": "On Point Market Research Group, LLC",
-      "location": "Remote (US)",
-      "url": "https://to.indeed.com/aaw2xp86z8f6",
-      "source": "Indeed",
-      "category": "art",
-      "note": "Remote project coordination at a marketing and technology company ($45k-$55k): tracking projects, action items and follow-ups for leadership; no degree listed, posted Dec 22. Verified via Indeed details."
-    },
-    {
-      "title": "Project Coordinator",
-      "company": "VergeSense",
-      "location": "Remote (US)",
-      "url": "https://jobs.lever.co/vergesense/6e4f812c-7119-4c6b-bd0a-7632cef8ef3d",
-      "source": "ZipRecruiter",
-      "category": "art",
-      "note": "Junior project coordinator supporting project managers at a workplace-sensor tech company ($60k-$68k), fully remote, posted 10 days ago. Unverified."
-    },
-    {
-      "title": "(USA) Specialist Technician, Technology Support",
-      "company": "Vizio",
-      "location": "Remote (US)",
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChZSU0NITXlnUVRMMmpqNU5ObnNIQkNBEiQwMWEyYmNhNi05MzRhLTdhZDctOWU1Yi0zMTMyNmI4M2Y5YmUaUEFBRW1CakdBTk9vdmtTcVEzYjhZRkd4WlhJYWNVU0pIdWZMS0tVSDFoU3lCemcySEtJQThmS1FLTllhbHo1SjZzY0ZxcEVUU1V0MlIxZXlXIMmtBRACGMmtBSKCAWh0dHBzOi8vY2xpY2suYXBwY2FzdC5pby90L0lJR2xjel91V05ONDRMLUl2MlljMmZOQmxlaVZ5YzhZRU56WC1teHdCdUFZeHF2WEQwVmN1R2ZaY04zSjk5QnJIVXdpdVg4SUNOOFZaelY0ZDVuelR3PT0_Y2lkPVtjbGlja19pZF0%3D&tsid=100000502",
-      "source": "ZipRecruiter",
-      "category": "art",
-      "note": "Technology support role at a consumer electronics/tech company ($50k-$96k), remote optional, posted 11 days ago. Unverified."
-    },
-    {
-      "title": "Technical Support Specialist",
-      "company": "FOBA (Veralto)",
-      "location": "Remote (US)",
-      "url": "https://veralto.wd1.myworkdayjobs.com/AlltecFOBACareerSite/job/Technical-Support-Specialist_R10270110",
-      "source": "ZipRecruiter",
-      "category": "art",
-      "note": "Junior-tagged remote technical support role at a laser-marking tech company ($64k-$72k), posted 6 days ago. Unverified."
-    },
-    {
-      "title": "Character Artist - Talent Pool (2026 Opportunities)",
-      "company": "Liquid Development",
-      "location": "Remote (US)",
-      "url": "https://apply.workable.com/j/E536BA1493",
-      "source": "ZipRecruiter",
-      "category": "art",
-      "note": "Contract 3D character art for game projects at an art-outsourcing studio ($56k-$66k), remote, junior-tagged; a talent pool rather than a single opening. Unverified."
-    },
-    {
-      "title": "End User Analyst",
-      "company": "Faroutsolutions",
-      "location": "Jersey City, NJ (hybrid)",
-      "url": "https://to.indeed.com/aapgxtyj7wzn",
-      "source": "Indeed",
-      "category": "art",
-      "note": "First-tier ticket, chat and phone support at an IT services company ($22-$24/hr), associate degree or 1-2 years of experience, hybrid with a short train + PATH commute. Verified via Indeed details."
-    },
-    {
-      "title": "Software Training Specialist",
-      "company": "Phoenix Data Systems, Inc.",
-      "location": "Remote (US)",
-      "url": "https://to.indeed.com/aaldbjgggy6z",
-      "source": "Indeed",
-      "category": "art",
-      "note": "Remote customer training and support for a maintenance-management software product; degree or equivalent experience, about one week a month of travel. Verified via Indeed details."
-    },
-    {
-      "title": "Junior Software QA Tester - Contingent",
-      "company": "Aretum",
-      "location": "Remote (US)",
-      "url": "https://apply.workable.com/j/28FBA4E8D6",
-      "source": "ZipRecruiter",
-      "category": "art",
-      "note": "Junior software QA tester role ($80k-$110k), remote optional, posted 4 days ago; government contractor, so check for clearance or citizenship requirements. Unverified."
-    },
-    {
-      "title": "Associate Integrated Producer",
-      "company": "Omnicom",
-      "location": "Remote (US)",
-      "url": "https://interpublic.wd5.myworkdayjobs.com/OMC/job/Associate-Integrated-Producer_R20829",
-      "source": "ZipRecruiter",
-      "category": "art",
-      "note": "Associate-level production coordination at a large agency network ($50k-$57.5k), remote optional, posted 6 days ago. Unverified."
-    },
-    {
-      "title": "BOH Manager",
-      "company": "Tacoria",
-      "location": "Hoboken, NJ",
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChZoRjlqTE9aYjRpcEltUUR3VUJPNmZ3EiQwMWEyYmNhNy0xYjk3LTcxMDMtODRjZi1jZTRlOThhZDM3ZWMaUEFBRUdXaXpmLTYxX21RSTZ6MlhqbXdMNk9uVmdqV29yeTBidlYzTjExdmlXTzQ3MEU2Mm1oR0JSeHVDRjU5R0hiTlRsOVRfUi1RY0FxUW1IIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
+      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChZiTERhMVRDTlZFSXVCZ0pqSV9ZZjNBEiQwMWEyYzFjZC02YTk5LTc2MTUtOTA2MS1iNTQ3NDJiOTgwYWMaUEFBR0FTQU1KbUQwbXlYaHdVR2NEaFJfVG9ZTkp3WFRpX013ZF9sT2JJQkgzdzFINHl6S3ZfNzVDUWh6OFBsLV90UU9lNThNUE4zOFNYdzJfIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
       "source": "ZipRecruiter",
       "category": "ops",
-      "note": "Back-of-house manager at a fast-casual restaurant group ($60k-$75k), short train + PATH commute; the same role is also posted for the Jersey City location. Posted 5 days ago. Unverified."
+      "note": "Assistant GM at a ping-pong social club and restaurant ($68k-$78k), short subway ride from Penn Station, posted 13 days ago. Unverified."
     },
     {
-      "title": "Used Inventory Control Specialist",
-      "company": "B&H Photo-Video-Pro Audio",
+      "title": "Restaurant Manager",
+      "company": "Zuma Restaurants",
       "location": "Manhattan, NY",
-      "url": "https://jobs.dayforcehcm.com/en-US/bav/CANDIDATEPORTAL/jobs/12182",
+      "url": "https://harri.com/zuma-newyork/job/2883663-restaurant-manager-235",
       "source": "ZipRecruiter",
       "category": "ops",
-      "note": "Inventory control for used gear at a large electronics retailer ($52k-$72k), short walk from Penn Station, posted 6 days ago. Unverified."
+      "note": "Restaurant manager at a high-volume Midtown restaurant ($75k-$85k), short train commute, posted 12 days ago. Unverified."
     },
     {
-      "title": "Facility Operations Supervisor (Full-Time)",
-      "company": "Life Time, Inc.",
-      "location": "Manhattan, NY",
-      "url": "https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Facility-Operations-Supervisor--Full-Time-_R-179631",
-      "source": "ZipRecruiter",
+      "title": "Kitchen Leader",
+      "company": "Chipotle Mexican Grill",
+      "location": "Jersey City, NJ",
+      "url": "https://to.indeed.com/aasj89h7dz6w",
+      "source": "Indeed",
       "category": "ops",
-      "note": "Supervisor role running facility operations and a team at a fitness club ($42k+), short train commute, posted 8 days ago. Unverified."
-    },
-    {
-      "title": "Assistant Manager",
-      "company": "Dollar Tree",
-      "location": "New Brunswick, NJ",
-      "url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/assistant-manager_R-378503",
-      "source": "ZipRecruiter",
-      "category": "ops",
-      "note": "Store assistant manager covering stock, staffing and operations ($33k-$46.5k), short train commute, posted 11 days ago. Unverified."
+      "note": "Kitchen lead role covering food ordering, inventory and FIFO, and training crew, on a manager-track ladder ($17.40-$19.35/hr plus tips); high school diploma only, short train + PATH commute, posted Dec 28. Verified via Indeed details."
     }
   ]
 }
