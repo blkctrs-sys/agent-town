@@ -1,7 +1,7 @@
 {
   "agent": "job-scout",
-  "state": "done",
-  "updated": "2026-12-30T12:38:55Z",
+  "state": "working",
+  "updated": "2026-12-31T12:35:25Z",
   "lastRun": "2026-12-30T12:38:55Z",
   "summary": "Found 7 new roles: 4 art, 3 operations. 3 tailored resume drafts ready.",
   "report": "jobs/2026-12-30.md",
