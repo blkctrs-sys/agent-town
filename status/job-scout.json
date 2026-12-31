@@ -1,73 +1,64 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2026-12-31T12:35:25Z",
-  "lastRun": "2026-12-30T12:38:55Z",
-  "summary": "Found 7 new roles: 4 art, 3 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-30.md",
+  "state": "done",
+  "updated": "2026-12-31T12:39:02Z",
+  "lastRun": "2026-12-31T12:39:02Z",
+  "summary": "Found 6 new roles: 1 art, 5 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2026-12-31.md",
   "items": [
     {
-      "title": "Support Agent L1 - US Postal Support",
-      "company": "NCR",
+      "title": "Consumer Tech Support Specialist - Remote",
+      "company": "ReSound (GN Group)",
       "location": "Remote (US)",
-      "url": "https://ncr.wd1.myworkdayjobs.com/ext_us/job/Support-Agent-L1---US-Postal-Support_R0159312",
+      "url": "https://gn.wd3.myworkdayjobs.com/ReSoundCareers/job/Consumer-Tech-Support-Specialist---Remote_R31065",
       "source": "ZipRecruiter",
       "category": "art",
-      "note": "Entry-level (L1) ticket-based technical support at a large tech company ($34.6k-$51.8k), fully remote, posted 3 days ago. Unverified."
+      "note": "Entry-level consumer technical support for a hearing and audio tech company's devices and apps ($24/hr), fully remote, posted 3 days ago. Unverified."
     },
     {
-      "title": "Studios & Creative Operations Coordinator",
-      "company": "Future Publishing",
-      "location": "New York, NY (hybrid)",
-      "url": "https://jobs.workable.com/view/peWWtxBcXgWKumG2mtaitB/hybrid-studios-%26-creative-operations-coordinator-in-new-york-at-future-publishing",
-      "source": "ZipRecruiter",
-      "category": "art",
-      "note": "Coordinator role running studio and creative operations at a digital media publisher whose brands include major gaming sites; hybrid in Manhattan, short train commute. Unverified."
-    },
-    {
-      "title": "Analyst - AI QA",
-      "company": "Hard Rock Digital",
-      "location": "Remote (US)",
-      "url": "https://hardrockdigital.recruitee.com/o/analyst-ai-qa",
-      "source": "ZipRecruiter",
-      "category": "art",
-      "note": "Analyst-level QA role at an online gaming and sportsbook tech company, remote optional, junior-tagged, posted yesterday. Unverified."
-    },
-    {
-      "title": "Associate Creative Producer",
-      "company": "Traliant",
-      "location": "Remote (US)",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4742365",
-      "source": "ZipRecruiter",
-      "category": "art",
-      "note": "Associate-level producer role on e-learning video and interactive training content at a tech company ($60k-$76k), fully remote. Unverified."
-    },
-    {
-      "title": "Manager in Training",
-      "company": "AutoZone",
-      "location": "Elizabeth, NJ",
-      "url": "https://to.indeed.com/aawvb4bqrgjw",
+      "title": "Assistant General Manager",
+      "company": "Rooted",
+      "location": "Manhattan, NY",
+      "url": "https://to.indeed.com/aajsjrpmknj2",
       "source": "Indeed",
       "category": "ops",
-      "note": "8-12 week manager-track program covering inventory accuracy, staffing and training; high school diploma only, short train commute, posted Dec 29. Verified via Indeed details."
+      "note": "Kitchen-focused AGM at a fast-casual restaurant owning ordering, weekly inventory counts, vendor checks and waste tracking (from $75k); asks for 2+ years leading a high-volume kitchen, no degree required, posted Dec 30; confirm the store address is near Penn Station. Verified via Indeed details."
     },
     {
-      "title": "Inventory Control Specialist - Starborn",
-      "company": "PrimeSource Building Products",
-      "location": "Edison, NJ",
-      "url": "https://myjobs.adp.com/primesourceexternalcareers/cx/job-details?reqId=5001239275000",
-      "source": "ZipRecruiter",
-      "category": "ops",
-      "note": "Inventory control role at a building-products distributor, short train commute, posted 2 days ago. Unverified."
-    },
-    {
-      "title": "Kitchen Manager",
-      "company": "FHC 424 5th Ave.",
+      "title": "Restaurant Manager",
+      "company": "Angelo's Pizza",
       "location": "Manhattan, NY",
-      "url": "https://www.ziprecruiter.com/job-redirect?match_token=CpQBChY0Ym1pcjg0bXBlRm1tSTNhQUlNTm1nEiQwMWEyYzZmMy1kYjkzLTc5NTYtYWQ1OC0xNjZjNjI0OWIyOWMaUEFBRm9NOURWX3psOFk1cnN1TllyVUVOcEp1OHJUMWZVQXo2aEpLZWI0cDFwV1NVVDhFNzhjTEY2eDFINkhodGRRWmtvSmdWMk1iajdVZTJZIMmtBRABGMmtBQ%3D%3D&tsid=100000502",
+      "url": "https://to.indeed.com/aaszfxrjcj9m",
+      "source": "Indeed",
+      "category": "ops",
+      "note": "Restaurant manager role covering inventory control, scheduling, staff training and food safety ($70k-$80k), no degree required, posted Dec 18; confirm which Manhattan location. Verified via Indeed details."
+    },
+    {
+      "title": "Assistant Store Manager (23rd & 7th) Full Time",
+      "company": "TD Bank",
+      "location": "Manhattan, NY",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Assistant-Store-Manager--23rd---7th--Full-Time_R_1528745",
       "source": "ZipRecruiter",
       "category": "ops",
-      "note": "Kitchen manager at a Midtown restaurant ($70k), a short walk from Penn Station, posted yesterday. Unverified."
+      "note": "Assistant store manager track at a Chelsea bank branch a short walk from Penn Station ($32-$47.75/hr), posted 3 days ago; may prefer retail banking experience. Unverified."
+    },
+    {
+      "title": "Logistics Coordinator",
+      "company": "Gellert Global Group",
+      "location": "Elizabeth, NJ",
+      "url": "https://apply.clearcompany.com/gellertglobalgroup?jobId=7faf1df8-e323-608c-aaab-f0caa96de832",
+      "source": "ZipRecruiter",
+      "category": "ops",
+      "note": "Logistics coordinator at a food importer and distributor, short train commute, posted today. Unverified."
+    },
+    {
+      "title": "Asset Management Specialist",
+      "company": "YQN",
+      "location": "Port Reading, NJ",
+      "url": "https://job-boards.greenhouse.io/yqn/jobs/4573051009",
+      "source": "ZipRecruiter",
+      "category": "ops",
+      "note": "Asset and inventory tracking role at a logistics company ($20-$25/hr) in Woodbridge Township, near a train stop, posted yesterday. Unverified."
     }
   ]
 }
