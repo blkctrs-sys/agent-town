@@ -1,64 +1,64 @@
 {
   "agent": "job-scout",
-  "state": "working",
-  "updated": "2027-01-01T12:35:31Z",
-  "lastRun": "2026-12-31T12:39:02Z",
-  "summary": "Found 6 new roles: 1 art, 5 operations. 3 tailored resume drafts ready.",
-  "report": "jobs/2026-12-31.md",
+  "state": "done",
+  "updated": "2027-01-01T12:39:11Z",
+  "lastRun": "2027-01-01T12:39:11Z",
+  "summary": "Found 6 new roles: 3 art, 3 operations. 3 tailored resume drafts ready.",
+  "report": "jobs/2027-01-01.md",
   "items": [
     {
-      "title": "Consumer Tech Support Specialist - Remote",
-      "company": "ReSound (GN Group)",
+      "title": "Technical Client Support Specialist",
+      "company": "Cordance",
       "location": "Remote (US)",
-      "url": "https://gn.wd3.myworkdayjobs.com/ReSoundCareers/job/Consumer-Tech-Support-Specialist---Remote_R31065",
+      "url": "https://boards.greenhouse.io/cordance/jobs/5522277008",
       "source": "ZipRecruiter",
       "category": "art",
-      "note": "Entry-level consumer technical support for a hearing and audio tech company's devices and apps ($24/hr), fully remote, posted 3 days ago. Unverified."
+      "note": "Technical support role at a software company, fully remote in the US and posted yesterday; ticket-based troubleshooting work with no degree listed. Unverified."
     },
     {
-      "title": "Assistant General Manager",
-      "company": "Rooted",
-      "location": "Manhattan, NY",
-      "url": "https://to.indeed.com/aajsjrpmknj2",
+      "title": "Customer Support Specialist",
+      "company": "Everway",
+      "location": "Remote (US)",
+      "url": "https://boards.greenhouse.io/everway/jobs/4735466006",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Chat, phone and email support for an education-software company, US-only remote, posted 2 days ago; earlier versions were seasonal, so confirm whether it is permanent. Unverified."
+    },
+    {
+      "title": "Customer Support Representative",
+      "company": "ProSites",
+      "location": "Remote (US)",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749297",
+      "source": "ZipRecruiter",
+      "category": "art",
+      "note": "Remote customer support for a website and marketing software company ($22/hr), entry-level friendly, posted 8 days ago. Unverified."
+    },
+    {
+      "title": "Inventory Specialist",
+      "company": "Walgreens",
+      "location": "Elizabeth, NJ",
+      "url": "https://to.indeed.com/aaxnjvqv6y67",
       "source": "Indeed",
       "category": "ops",
-      "note": "Kitchen-focused AGM at a fast-casual restaurant owning ordering, weekly inventory counts, vendor checks and waste tracking (from $75k); asks for 2+ years leading a high-volume kitchen, no degree required, posted Dec 30; confirm the store address is near Penn Station. Verified via Indeed details."
+      "note": "Store inventory role owning receiving, counts, ordering and vendor claims ($18.50-$23.50/hr), short train commute, no degree required, posted Dec 29. Verified via Indeed details."
     },
     {
       "title": "Restaurant Manager",
-      "company": "Angelo's Pizza",
-      "location": "Manhattan, NY",
-      "url": "https://to.indeed.com/aaszfxrjcj9m",
+      "company": "Lola's Cocina Latina",
+      "location": "Elizabeth, NJ",
+      "url": "https://to.indeed.com/aajzpjcmzqbx",
       "source": "Indeed",
       "category": "ops",
-      "note": "Restaurant manager role covering inventory control, scheduling, staff training and food safety ($70k-$80k), no degree required, posted Dec 18; confirm which Manhattan location. Verified via Indeed details."
+      "note": "Restaurant manager covering staffing, training, food safety and inventory control ($60k-$100k), short train commute, no degree required; prefers 2 years as a manager. Verified via Indeed details."
     },
     {
-      "title": "Assistant Store Manager (23rd & 7th) Full Time",
-      "company": "TD Bank",
+      "title": "Temporary Procurement Coordinator",
+      "company": "Institute for Community Living (ICL)",
       "location": "Manhattan, NY",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Assistant-Store-Manager--23rd---7th--Full-Time_R_1528745",
-      "source": "ZipRecruiter",
+      "url": "https://to.indeed.com/aab7mpm8pqfx",
+      "source": "Indeed",
       "category": "ops",
-      "note": "Assistant store manager track at a Chelsea bank branch a short walk from Penn Station ($32-$47.75/hr), posted 3 days ago; may prefer retail banking experience. Unverified."
-    },
-    {
-      "title": "Logistics Coordinator",
-      "company": "Gellert Global Group",
-      "location": "Elizabeth, NJ",
-      "url": "https://apply.clearcompany.com/gellertglobalgroup?jobId=7faf1df8-e323-608c-aaab-f0caa96de832",
-      "source": "ZipRecruiter",
-      "category": "ops",
-      "note": "Logistics coordinator at a food importer and distributor, short train commute, posted today. Unverified."
-    },
-    {
-      "title": "Asset Management Specialist",
-      "company": "YQN",
-      "location": "Port Reading, NJ",
-      "url": "https://job-boards.greenhouse.io/yqn/jobs/4573051009",
-      "source": "ZipRecruiter",
-      "category": "ops",
-      "note": "Asset and inventory tracking role at a logistics company ($20-$25/hr) in Woodbridge Township, near a train stop, posted yesterday. Unverified."
+      "note": "Two-month onsite purchasing role processing purchase and vendor orders ($28/hr), no degree required, posted Dec 31; confirm the office address. Verified via Indeed details."
     }
   ]
 }
